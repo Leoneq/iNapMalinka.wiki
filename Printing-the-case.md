@@ -3,8 +3,8 @@ In the source you'll find 6 .3mf files: shell, cover, button, buttons_dpad, and 
 ![image](https://user-images.githubusercontent.com/36605644/174475160-a3c7bf76-75f3-44df-809a-428895088134.png)
 ![image](https://user-images.githubusercontent.com/36605644/174475166-b1afab23-300c-4e43-a674-8f624208e786.png)
 ![image](https://user-images.githubusercontent.com/36605644/174475176-0d47388d-97e1-48bf-9e37-172565110f86.png)
-![image](https://user-images.githubusercontent.com/36605644/174475187-40bd3aba-9ef4-47a6-88a2-d56014e31861.png)
-Printing triggers is a bit tricky. The blue cubes are forced supports - so after slicing, it should look like that:
+![image](https://user-images.githubusercontent.com/36605644/174475187-40bd3aba-9ef4-47a6-88a2-d56014e31861.png)  
+Printing triggers is a bit tricky. The blue cubes are forced supports - so after slicing, it should look like that:  
 ![image](https://user-images.githubusercontent.com/36605644/174475215-fcf1fe75-dfcc-451b-9750-91f693d23e6b.png)
 
 # Postprocessing
