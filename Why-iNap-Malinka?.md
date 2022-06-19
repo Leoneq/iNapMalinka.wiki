@@ -2,10 +2,10 @@
 ![image](https://user-images.githubusercontent.com/36605644/174112569-7e4b8f17-5a89-4eee-bd9f-1d1006ba0114.png)
 
 # One out of many
-iNap Malinka is yet another project of DIY Pi based handhelds. It was mostly created to play games and tinker at once: it can be used as a remote for any projects with the NRF24l01 radio. It has many (probably too many) inputs: two joysticks, abxy and dpad buttons, and even a touch screen, allowing You to design very user-friendly applications. Big screen, small size makes it actually practical and not just "another" gadget.
+iNap Malinka is yet another project of DIY Pi based handhelds. It was mostly created to play games and tinker at once: it can be used as a remote for any projects with the NRF24l01 radio. It has many (probably too many) inputs: two joysticks, abxy and dpad buttons, allowing You to design very user-friendly applications. Big screen, small size makes it actually practical and not just "another" gadget.
 ### Why Malinka?
 * extremely small size compared to other pi handhelds
-* big, colorful LCD with touch screen (!)
+* big, colorful LCD
 * two joysticks allowing to play more modern games
 * NRF24L01 radio makes it a perfect remote!
 * only 3 external ICs, without any aux microcontroller
@@ -17,7 +17,7 @@ iNap Malinka is yet another project of DIY Pi based handhelds. It was mostly cre
 * intermediate soldering skills are needed
 * uses parts of Nintendo Switch
 # Specifications
-* 3.5" 480x320 ILI9488 screen with capacitive touch controller
+* 3.5" 480x320 ILI9488 screen with capacitive touch controller (touch not supported)
 * Raspberry Pi Zero 2W with possible OC
 * 1500mAh lipo battery
 * dimensions 154x68x12mm (with case)
