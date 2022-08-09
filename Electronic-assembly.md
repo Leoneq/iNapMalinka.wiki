@@ -76,8 +76,116 @@ RADIO_MISO, BTN_START
 TFT_LED,    RADIO_MOSI
 GND,        RADIO_SCK
 ```
+Once you're done with it, and all connections are checked and fixed, it's time for another haribo bear(s). Now only small SMD components are left - let's begin with smallest U3 - tin one corner pad:
 
-(todo; need to take some pics!)
-Solder the 40 pin connector **first**. Solder two positioning pads (and make sure its positioned very well), then solder all pins together. Remember to put **a lot** of soldering paste. Next, take desoldering wire and get all the solder from the pins, which should leave only as much as needed (thus, soldered). Once the process is done, inspect connections very wisely.
-If you think you've soldered it well, put some isopropanol on it and clean all soldering paste with brush - even inside the connector. Once you're finished, clean residual paste with ESD cloth.
-Solder other connectors, ICs, then passive elements. At the end, solder the Pi. Its surface mount here, so soldering it will be a bit tricky - first you need to secure it with mounting holes, to keep it in place. Each pad needs to be heated up well, it would be best to put the tip inside. Remember about soldering paste. At the end, check the connections with multimeter - if everything's good, you can attach both joysticks, battery and LCD.
+![image](https://user-images.githubusercontent.com/36605644/183712586-d09ba9a0-033f-4317-b055-baf8a183d7cc.png)
+
+Mount and align the IC properly. Spot that the dots are indicating the first pin - the dot on the IC must match the dot on the PCB!
+
+![image](https://user-images.githubusercontent.com/36605644/183712727-3a21bdce-056f-41b5-9f78-bf066c1a6633.png)
+
+Solder the other corner, and all remaining pins. As you can see, my IC twisted a little but its fine as long as connections are correct:
+
+![image](https://user-images.githubusercontent.com/36605644/183712859-510fa10c-06a1-4292-a4d5-dfcb813af0a3.png)
+
+Remember to take your time, and apply a lot of flux. Repeat the process for U7, Q1, U1 and U2:
+
+![image](https://user-images.githubusercontent.com/36605644/183713045-480f5a81-b717-4569-98e4-7a81b6b2c762.png)
+
+Now we will attach the radio module. Once again, tin and align using one pad: 
+
+![image](https://user-images.githubusercontent.com/36605644/183713257-84786e16-2214-49e7-a0c8-9b7e84667ac4.png)
+
+Apply even more flux, and when pressing the module into the main board, solder the mounting pad. It will keep the module flat and attached well.
+
+![image](https://user-images.githubusercontent.com/36605644/183713442-0c6e3dc1-3b7f-42e4-8e4a-8cabcfccced0.png)
+
+Solder the rest of the pins, and voila! This is the result you should so far:
+
+![image](https://user-images.githubusercontent.com/36605644/183713616-6d0e90d4-e514-49df-9d2b-acfb0439c0a1.png)
+
+It's time to solder the connectors. The process is quite repeatitive, as again, we need to attach the connector using one pad,
+
+![image](https://user-images.githubusercontent.com/36605644/183713769-530e88ad-d4d0-4b6e-adea-b1136debf76c.png)
+
+Solder other pads (but for this USB-C connector, they *must* remain flat as LCD goes in top of them!
+
+![image](https://user-images.githubusercontent.com/36605644/183713898-a146aaa6-9348-4fc4-9afb-4d4a182b4a23.png)
+
+And all you need to do is to tin other pins as well.
+
+![image](https://user-images.githubusercontent.com/36605644/183714050-65a5185a-4c9a-44a5-a72d-6a8f43f4b1a5.png)
+
+Make similar thing with the SMA connector. It's meant to be mount on the edge, but on thicker boards - so make sure it's flat on the radio side, and "floating" on the screen side:
+
+![image](https://user-images.githubusercontent.com/36605644/183717755-b9731446-968f-4e1c-9627-d8dc6234984c.png)
+
+You will need to apply a little bit more solder to connect it on the other side as well.
+
+![image](https://user-images.githubusercontent.com/36605644/183718000-9bc53f8e-f3b0-4616-ac54-352e32f6ea60.png)
+
+We will move our focus to an LED now. On it's underside, there's a green line indicating the cathode. That line must be facing the "LED1" label:
+
+![image](https://user-images.githubusercontent.com/36605644/183714471-176283f8-0cd5-445b-9c0e-9f283e0721a4.png)
+
+Solder the resistors too. Follow the schematic to check all components' places!
+
+![image](https://user-images.githubusercontent.com/36605644/183714768-36938734-e8f4-47a3-a17f-3ec99a77c3ed.png)
+
+Continue soldering the passive components, and don't forget about D1 in top left corner. A note here though, DO NOT solder L1, L2, L3 and L4, but short them as shown:
+
+![image](https://user-images.githubusercontent.com/36605644/183720825-ddfaeccd-3714-42fb-99a5-eca609c146f8.png)
+
+
+Keep L1-L4 in case where your audio would be poor quality.
+
+![image](https://user-images.githubusercontent.com/36605644/183714943-7e35942b-b9c0-44b7-b5c1-3a779a7a4442.png)
+
+The audio capacitors are surface-mount too, despite being THT. Just cut their leads as shown:
+
+![image](https://user-images.githubusercontent.com/36605644/183715586-64163e43-1203-4fd5-bfdd-dd5283e8020e.png)
+
+Bend them down:
+
+![image](https://user-images.githubusercontent.com/36605644/183715672-c5fe7806-4cdd-4b12-ab26-b413e6687f6a.png)
+
+And attach on place. The blue/gray strip on them indicates the cathode (**minus** side). The other one goes on the plus! Make EXTRA sure that you haven't swapped their leads, they won't work properly.
+
+![image](https://user-images.githubusercontent.com/36605644/183715700-046d66cb-6333-450f-b6c0-ddc8cb5d73e1.png)
+
+One of last things to do is to connect the radio module with the SMA connector. There's a small IPX connector on it, so I grabbed myself a [small kit with a coaxial wire and an SMA antenna](https://aliexpress.com/item/1005001418963771.html). Cut it down to about 40mm length, or whatever is suitable for your setup:
+
+![image](https://user-images.githubusercontent.com/36605644/183717214-1bfa4375-c6c2-48d5-9294-1db98d3a5b06.png)
+
+![image](https://user-images.githubusercontent.com/36605644/183717283-1b7c9c80-eb31-4c67-955b-84fad334b53f.png)
+
+**Very carefully* strip the coaxial wire so the core and shield are exposed well. Make some kind of a "cross" shape as shown:
+
+![image](https://user-images.githubusercontent.com/36605644/183718356-3a2a0437-7646-4e5a-a6d9-9c114da70329.png)
+
+Tin it (and make sure to not make bridges!)
+
+![image](https://user-images.githubusercontent.com/36605644/183718540-b3da0b49-cad8-4a11-af1a-6d9dd10bb697.png)
+
+And solder it symmetrically, again make extra sure that the core isn't shorted to the shield. Use a multimeter to check it!
+
+![image](https://user-images.githubusercontent.com/36605644/183718604-6d133bb5-040c-46f1-85ed-5e1440b1ff6f.png)
+
+This is another checkpoint. Take some more haribos. We can boot up the Pi already! Make sure that your board looks just as this one:
+
+![image](https://user-images.githubusercontent.com/36605644/183721577-3c4e15c9-e584-4640-82dc-eafe48041f2f.png)
+
+![image](https://user-images.githubusercontent.com/36605644/183721666-6cfd5f9f-bd0e-4c31-869a-077332669591.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
