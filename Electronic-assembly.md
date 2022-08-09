@@ -13,7 +13,7 @@ To assemble the handheld, you will need both tools and soldering skills. It woul
 * a screwdriver
 * ESD cloth along with an ESD brush
 * third hand and/or PCB holder
-* and of course, a soldering iron.
+* and of course, a soldering iron.  
 Optional, but really recommended:
 * straight pliers
 * desoldering pump
@@ -47,6 +47,7 @@ Once finished, the connector should look pretty well, and no flux should be visi
 ![image](https://user-images.githubusercontent.com/36605644/183708737-d713f1f8-480a-4619-8ff1-ae8125ab58b4.png)
 Congratulations, if you made it so far! Take a break, eat a haribo bear. There are only 3 smaller connectors left!! Repeat the process for them too, but if you feel confident, try soldering them just by applying only necessary amount of solder. Use magnifier or your phone if you need to see connections more clearly, as I do:
 ![image](https://user-images.githubusercontent.com/36605644/183709258-7ae6c179-b4a5-430f-8eb1-16398fc769e3.png)
+## Raspberry Pi
 Once we are done with them, the hardest part is over. Time for the semi-hard part - the Raspberry Pi. Don't mind that my Pi is cut in the corner, you **don't** need to do it. Mount the Pi on it's place using two screws, washers are necessary to not damage the PCB!
 ![image](https://user-images.githubusercontent.com/36605644/183709705-46685978-bb1d-410a-8c32-3064fd495edd.png)
 ![image](https://user-images.githubusercontent.com/36605644/183709747-08b61a7e-930d-4063-9cac-60bd311f5d45.png)
@@ -76,6 +77,7 @@ RADIO_MISO, BTN_START
 TFT_LED,    RADIO_MOSI
 GND,        RADIO_SCK
 ```
+## ICs
 Once you're done with it, and all connections are checked and fixed, it's time for another haribo bear(s). Now only small SMD components are left - let's begin with smallest U3 - tin one corner pad:
 
 ![image](https://user-images.githubusercontent.com/36605644/183712586-d09ba9a0-033f-4317-b055-baf8a183d7cc.png)
@@ -104,6 +106,8 @@ Solder the rest of the pins, and voila! This is the result you should so far:
 
 ![image](https://user-images.githubusercontent.com/36605644/183713616-6d0e90d4-e514-49df-9d2b-acfb0439c0a1.png)
 
+## Connectors
+
 It's time to solder the connectors. The process is quite repeatitive, as again, we need to attach the connector using one pad,
 
 ![image](https://user-images.githubusercontent.com/36605644/183713769-530e88ad-d4d0-4b6e-adea-b1136debf76c.png)
@@ -124,6 +128,8 @@ You will need to apply a little bit more solder to connect it on the other side 
 
 ![image](https://user-images.githubusercontent.com/36605644/183718000-9bc53f8e-f3b0-4616-ac54-352e32f6ea60.png)
 
+## Passive components
+
 We will move our focus to an LED now. On it's underside, there's a green line indicating the cathode. That line must be facing the "LED1" label:
 
 ![image](https://user-images.githubusercontent.com/36605644/183714471-176283f8-0cd5-445b-9c0e-9f283e0721a4.png)
@@ -135,7 +141,6 @@ Solder the resistors too. Follow the schematic to check all components' places!
 Continue soldering the passive components, and don't forget about D1 in top left corner. A note here though, DO NOT solder L1, L2, L3 and L4, but short them as shown:
 
 ![image](https://user-images.githubusercontent.com/36605644/183720825-ddfaeccd-3714-42fb-99a5-eca609c146f8.png)
-
 
 Keep L1-L4 in case where your audio would be poor quality.
 
