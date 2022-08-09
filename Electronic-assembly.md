@@ -14,6 +14,7 @@ To assemble the handheld, you will need both tools and soldering skills. It woul
 * ESD cloth along with an ESD brush
 * third hand and/or PCB holder
 * and of course, a soldering iron.  
+
 Optional, but really recommended:
 * straight pliers
 * desoldering pump
