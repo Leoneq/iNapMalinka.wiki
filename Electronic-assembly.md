@@ -1,6 +1,6 @@
 # Needed tools
 ![image](https://user-images.githubusercontent.com/36605644/183702449-c6f3fb2d-e3fe-41d1-b9b4-91c1cb5fd377.png)
-To assemble the handheld, you will need both tools and soldering skills. It would be really cool if you had a hotair station - but in this tutorial we will show you how to assemble the Malinka just with a soldering iron. Tool checklist:
+To assemble the handheld, you will need both tools and soldering skills. It would be really cool if you had a hotair station - but in this tutorial I will show you how to assemble the Malinka just with a soldering iron. Tool checklist:
 * cutting pliers
 * tweezers
 * solder (preferably thin and containing lead (Sn60Pb40), i use 0.4mm)
@@ -24,11 +24,11 @@ Optional, but really recommended:
 # BOM
 ![dsds](https://user-images.githubusercontent.com/36605644/183704973-146618c2-46a1-47fd-b507-26c418b1bcdf.png)
 
-The Bill-Of-Materials is included in the repository. You will need two M2.5 screws with nuts and washers too, for the assembly process. Don't remember about the SD card too!
+The Bill-Of-Materials is included in the repository. You will need two M2.5 screws with nuts and washers too for the assembly process. Don't remember about the SD card too!
 
 # Assembly
 Before assembling process, make sure that you have everything you need - all parts and tools. The assembly process can take up to 6 hours, so prepare a cup of water and haribo bears too, just to keep you motivated during the process. Let's go!
-### Soldering the FFC connectors
+## FFC connectors
 We will begin with the hardest part - just so if you screw up, you won't waste so much time. Preheat your soldering station to your favourite temperature.
 ![image](https://user-images.githubusercontent.com/36605644/183706286-337e08de-aa53-4cd8-af7e-0482b7da70cf.png)
 Mount your PCB so its rigid and you can solder it in a comfortable way. Apply a generous amount of solder flux on the pins.
