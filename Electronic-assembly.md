@@ -22,6 +22,7 @@ Optional, but really recommended:
 * desoldering pump
 * compressed air
 * a magnifier
+* haribo bears
 
 # BOM
 
