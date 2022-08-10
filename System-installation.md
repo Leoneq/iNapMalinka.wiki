@@ -1,12 +1,19 @@
+# System image or manual installation
+The recommended way to install OS onto the Malinka is to install a provided OS image available here. It's as simple as burning the image on an SD card using your favourite software, and it's all. However, if for any reason you wish to install everything on your pure RetroPie install, this guide will show you what to do.
 
-# Installing the OS
-The most suitable OS would be RetroPie, although it's possible to install [Raspbian](https://www.raspberrypi.com/software/operating-systems/) or other OS. If you don't want to run custom scripts, you may want to take look at [Lakka](https://www.lakka.tv). In this guide we will use RetroPie as it runs both games and custom scripts, and already has builtin many benefits like RetroArch.
+# Choosing the OS
+The most suitable OS would be RetroPie, although it's possible to install [Raspbian](https://www.raspberrypi.com/software/operating-systems/) or other OS. If you don't want to run custom scripts, you may want to take look at [Lakka](https://www.lakka.tv). In this guide we will use RetroPie as it runs both games *and* custom scripts, and already has builtin many benefits like RetroArch.
 
-Get an image [here](https://retropie.org.uk/download/) and choose the option for your Pi (probably Zero 2W). Install it on your SD card as you always do, for example with [balenaEtcher](https://www.balena.io/etcher/).
+Get an image from [here](https://retropie.org.uk/download/) and choose the option for your Pi (probably Zero 2W). Install it on your SD card as you always do, for example with [balenaEtcher](https://www.balena.io/etcher/).
 
 # Enabling SSH
 We want to run the Pi in headless mode, that is without screen nor keyboard. To do this, the Pi must connect to Wifi automatically and enable SSH connection. After burning your SD card, you should see a "boot" partition - copy files "ssh" (note the lack of extension) and "wpa_supplicant.conf". 
-Open the latter file and  update country code, ssid and password. Insert the card into Pi, and after few minutes it should be visible in your system (you can either log into your router and see connected devices, or use an [IP Scanner](https://www.advanced-ip-scanner.com)). 
+
+![image](https://user-images.githubusercontent.com/36605644/183885306-a4845190-8052-432f-99c8-e1fabf36dc18.png)
+
+![image](https://user-images.githubusercontent.com/36605644/183885343-3791a66a-d178-4ba4-b2a3-7f314704fde1.png)
+
+Open the latter file and  update country code, ssid and password. Insert the card into Pi, and after few minutes it should be visible in your local net (you can either log into your router and see connected devices, or use an [IP Scanner](https://www.advanced-ip-scanner.com)). 
 Use any SSH of your choice: PuTTy, Bitvise SSH or Windows builtin SSH. 
 Log in with password "raspberry", and change it if you want. You should see a screen like this:
 
@@ -22,8 +29,7 @@ RetroPie comes with built-in Samba and by default there are 4 folders: bios, rom
 Go to Control Panel, select Programs and "Turn Windows features on or off". Make sure to select "SMB 1.0/CIFS File Sharing Support"
 ![image](https://user-images.githubusercontent.com/36605644/174090723-aa3f02d4-f284-4862-b5ca-cc15fa04e083.png)
 ### Pi side
-Execute the command:
-`sudo nano /etc/samba/smb.conf`, or open the file smb.conf manually and add following text:
+Execute the command: `sudo nano /etc/samba/smb.conf`, or open the file smb.conf manually and add following text:
 ```
 [root]
 comment = root
@@ -45,7 +51,7 @@ In this file we will activate following things:
 * change the right screen resolution
 Open the file with `sudo nano /boot/config.txt` or open it manually.
 ### Enabling SPI
-The auxiliary SPI is used for radio and ADC converter. Add `dtoverlay=spi1-2cs` and **make sure to comment out** `#dtparam=spi=on`.
+The auxiliary SPI is used for the radio and ADC converter. Add `dtoverlay=spi1-2cs` and **make sure to comment** `#dtparam=spi=on`.
 We will use custom SPI driver for that.
 ### Changing screen resolution
 Add following lines:
