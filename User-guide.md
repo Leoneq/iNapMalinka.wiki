@@ -18,4 +18,4 @@ Additionally:
 * external antenna connector is needed only if you want to use the NRF24L01 module. Any SMA antenna should fit.
 * you can connect a monitor/tv through Micro HDMI. Remember to change resolution!
 
-Switching power off while device is running may corrupt some data! Remember to execute system shutdown first.
+Switching power off while device is running may corrupt some data! Remember to execute system shutdown first. Malinka will force a shutdown once the battery is almost drained out.
