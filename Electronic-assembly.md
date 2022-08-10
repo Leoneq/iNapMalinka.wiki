@@ -35,56 +35,56 @@ Before assembling process, make sure that you have everything you need - all par
 ## FFC connectors
 We will begin with the hardest part - just so if you screw up, you won't waste so much time. Preheat your soldering station to your favourite temperature.
 
-![image](https://user-images.githubusercontent.com/36605644/183706286-337e08de-aa53-4cd8-af7e-0482b7da70cf.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183706286-337e08de-aa53-4cd8-af7e-0482b7da70cf.png" width=40%"></div>
 
 Mount your PCB so its rigid and you can solder it in a comfortable way. Apply a generous amount of solder flux on the pins.
 
-![image](https://user-images.githubusercontent.com/36605644/183706627-da7c6fb5-0793-4d53-af47-1d8504cc4172.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183706627-da7c6fb5-0793-4d53-af47-1d8504cc4172.png" width=40%"></div>
 
 Stick the connector on place, and align it so the pins are meeting pads almost perfectly. Take your time. If you are sure you did it well, solder one mounting pad on the side of the connector:
 
-![image](https://user-images.githubusercontent.com/36605644/183707008-79015ad1-c477-45a4-ba73-0aafff51260d.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707008-79015ad1-c477-45a4-ba73-0aafff51260d.png" width=40%"></div>
 
 Solder the other side too, and again check if nothing moved. If you think everything's fine, then apply solder on all the pins. Basically, you want to make a huge solder bridge like here:
 
-![image](https://user-images.githubusercontent.com/36605644/183707295-8baa8120-eb71-4d1c-ac12-e394190aa6ba.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707295-8baa8120-eb71-4d1c-ac12-e394190aa6ba.png" width=40%"></div>
 
 Don't panic if it looks ugly, everything's under control! Take the desoldering wire, and slide it across all the pins. Remember to cut down tinned fragments, and apply more flux if needed.
 
-![image](https://user-images.githubusercontent.com/36605644/183707808-d336baa8-5a89-48eb-a499-0a7bafebc0cd.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707808-d336baa8-5a89-48eb-a499-0a7bafebc0cd.png" width=40%"></div>
 
 Once finished, it should look quite neat already. Make sure if there aren't any bridges left, and if so, remove them.
 
-![image](https://user-images.githubusercontent.com/36605644/183707990-679379e3-f019-415d-9355-557aeb496421.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707990-679379e3-f019-415d-9355-557aeb496421.png" width=40%"></div>
 
 After this step, the connector is basically soldered. Now we need to clean the remaining flux - apply a lot of IPA alcohol, and use brush and cloth to remove the remaining flux. It should be removed from the connector, pins, and of course - brush the inside of the connector too. A good approach is to put some alcohol inside, wait a second, and apply some compressed air inside. No flux can remain inside the connector! Remember to flip the lever during cleaning too.
 
-![image](https://user-images.githubusercontent.com/36605644/183708281-df457b97-e6fb-41e8-abe4-7ba2ac1c6dcb.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183708281-df457b97-e6fb-41e8-abe4-7ba2ac1c6dcb.png" width=40%"></div>
 
 Once finished, the connector should look pretty well, and no flux should be visible. 
 
-![image](https://user-images.githubusercontent.com/36605644/183708721-3eb1828c-b8c8-4fb0-89b8-c773964021e6.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183708721-3eb1828c-b8c8-4fb0-89b8-c773964021e6.png" width=40%"></div>
 
-![image](https://user-images.githubusercontent.com/36605644/183708737-d713f1f8-480a-4619-8ff1-ae8125ab58b4.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183708737-d713f1f8-480a-4619-8ff1-ae8125ab58b4.png" width=40%"></div>
 
 Congratulations, if you made it so far! Take a break, eat a haribo bear. There are only 3 smaller connectors left!! Repeat the process for them too, but if you feel confident, try soldering them just by applying only necessary amount of solder. Use magnifier or your phone if you need to see connections more clearly, as I do:
 
-![image](https://user-images.githubusercontent.com/36605644/183709258-7ae6c179-b4a5-430f-8eb1-16398fc769e3.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183709258-7ae6c179-b4a5-430f-8eb1-16398fc769e3.png" width=40%"></div>
 
 ## Raspberry Pi
 Once we are done with them, the hardest part is over. Time for the semi-hard part - the Raspberry Pi. Don't mind that my Pi is cut in the corner, you **don't** need to do it. Mount the Pi on it's place using two screws, washers are necessary to not damage the PCB!
 
-![image](https://user-images.githubusercontent.com/36605644/183709705-46685978-bb1d-410a-8c32-3064fd495edd.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183709705-46685978-bb1d-410a-8c32-3064fd495edd.png" width=40%"></div>
 
-![image](https://user-images.githubusercontent.com/36605644/183709747-08b61a7e-930d-4063-9cac-60bd311f5d45.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183709747-08b61a7e-930d-4063-9cac-60bd311f5d45.png" width=40%"></div>
 
 The Pi is surface-mount here, which means that soldering it will be quite different. You need to put the tip of soldering iron into the "cup", put some solder on it, and remove the iron. Remember to apply the flux if needed. Repeat the process for other 39 cups: 
 
-![image](https://user-images.githubusercontent.com/36605644/183710273-c8f56247-7bc9-4fd5-a4cd-28fe45b20867.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183710273-c8f56247-7bc9-4fd5-a4cd-28fe45b20867.png" width=40%"></div>
 
 Remember to clean it from remaining flux, using IPA, cloth and brush. Once you think you're done - you **must** check if you have soldered all pads correctly. Use some common pins and exposed pads for that, and check along with this list (first 3.3v pin is the square one):
 
-![image](https://user-images.githubusercontent.com/36605644/183711183-3fa64f4e-8b86-4df5-a7d6-10d65c1116e6.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183711183-3fa64f4e-8b86-4df5-a7d6-10d65c1116e6.png" width=40%"></div>
 
 ```
 3.3v,       VBAT
@@ -111,117 +111,104 @@ GND,        RADIO_SCK
 ## ICs
 Once you're done with it, and all connections are checked and fixed, it's time for another haribo bear(s). Now only small SMD components are left - let's begin with smallest U3 - tin one corner pad:
 
-![image](https://user-images.githubusercontent.com/36605644/183712586-d09ba9a0-033f-4317-b055-baf8a183d7cc.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183712586-d09ba9a0-033f-4317-b055-baf8a183d7cc.png" width=40%"></div>
 
 Mount and align the IC properly. Spot that the dots are indicating the first pin - the dot on the IC must match the dot on the PCB!
 
-![image](https://user-images.githubusercontent.com/36605644/183712727-3a21bdce-056f-41b5-9f78-bf066c1a6633.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183712727-3a21bdce-056f-41b5-9f78-bf066c1a6633.png" width=40%"></div>
 
 Solder the other corner, and all remaining pins. As you can see, my IC twisted a little but its fine as long as connections are correct:
 
-![image](https://user-images.githubusercontent.com/36605644/183712859-510fa10c-06a1-4292-a4d5-dfcb813af0a3.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183712859-510fa10c-06a1-4292-a4d5-dfcb813af0a3.png" width=40%"></div>
 
 Remember to take your time, and apply a lot of flux. Repeat the process for U7, Q1, U1 and U2:
 
-![image](https://user-images.githubusercontent.com/36605644/183713045-480f5a81-b717-4569-98e4-7a81b6b2c762.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713045-480f5a81-b717-4569-98e4-7a81b6b2c762.png" width=40%"></div>
 
 Now we will attach the radio module. Once again, tin and align using one pad: 
 
-![image](https://user-images.githubusercontent.com/36605644/183713257-84786e16-2214-49e7-a0c8-9b7e84667ac4.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713257-84786e16-2214-49e7-a0c8-9b7e84667ac4.png" width=40%"></div>
 
 Apply even more flux, and when pressing the module into the main board, solder the mounting pad. It will keep the module flat and attached well.
 
-![image](https://user-images.githubusercontent.com/36605644/183713442-0c6e3dc1-3b7f-42e4-8e4a-8cabcfccced0.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713442-0c6e3dc1-3b7f-42e4-8e4a-8cabcfccced0.png" width=40%"></div>
 
 Solder the rest of the pins, and voila! This is the result you should so far:
 
-![image](https://user-images.githubusercontent.com/36605644/183713616-6d0e90d4-e514-49df-9d2b-acfb0439c0a1.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713616-6d0e90d4-e514-49df-9d2b-acfb0439c0a1.png" width=40%"></div>
 
 ## Connectors
 
 It's time to solder the connectors. The process is quite repeatitive, as again, we need to attach the connector using one pad,
 
-![image](https://user-images.githubusercontent.com/36605644/183713769-530e88ad-d4d0-4b6e-adea-b1136debf76c.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713769-530e88ad-d4d0-4b6e-adea-b1136debf76c.png" width=40%"></div>
 
 Solder other pads (but for this USB-C connector, they *must* remain flat as LCD goes in top of them!
 
-![image](https://user-images.githubusercontent.com/36605644/183713898-a146aaa6-9348-4fc4-9afb-4d4a182b4a23.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713898-a146aaa6-9348-4fc4-9afb-4d4a182b4a23.png" width=40%"></div>
 
 And all you need to do is to tin other pins as well.
 
-![image](https://user-images.githubusercontent.com/36605644/183714050-65a5185a-4c9a-44a5-a72d-6a8f43f4b1a5.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183714050-65a5185a-4c9a-44a5-a72d-6a8f43f4b1a5.png" width=40%"></div>
 
 Make similar thing with the SMA connector. It's meant to be mount on the edge, but on thicker boards - so make sure it's flat on the radio side, and "floating" on the screen side:
 
-![image](https://user-images.githubusercontent.com/36605644/183717755-b9731446-968f-4e1c-9627-d8dc6234984c.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183717755-b9731446-968f-4e1c-9627-d8dc6234984c.png" width=40%"></div>
 
 You will need to apply a little bit more solder to connect it on the other side as well.
 
-![image](https://user-images.githubusercontent.com/36605644/183718000-9bc53f8e-f3b0-4616-ac54-352e32f6ea60.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183718000-9bc53f8e-f3b0-4616-ac54-352e32f6ea60.png" width=40%"></div>
 
 ## Passive components
 
 We will move our focus to an LED now. On it's underside, there's a green line indicating the cathode. That line must be facing the "LED1" label:
 
-![image](https://user-images.githubusercontent.com/36605644/183714471-176283f8-0cd5-445b-9c0e-9f283e0721a4.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183714471-176283f8-0cd5-445b-9c0e-9f283e0721a4.png" width=40%"></div>
 
 Solder the resistors too. Follow the schematic to check all components' places!
 
-![image](https://user-images.githubusercontent.com/36605644/183714768-36938734-e8f4-47a3-a17f-3ec99a77c3ed.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183714768-36938734-e8f4-47a3-a17f-3ec99a77c3ed.png" width=40%"></div>
 
 Continue soldering the passive components, and don't forget about D1 in top left corner. A note here though, DO NOT solder L1, L2, L3 and L4, but short them as shown:
 
-![image](https://user-images.githubusercontent.com/36605644/183720825-ddfaeccd-3714-42fb-99a5-eca609c146f8.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183720825-ddfaeccd-3714-42fb-99a5-eca609c146f8.png" width=40%"></div>
 
 Keep L1-L4 in case where your audio would be poor quality.
 
-![image](https://user-images.githubusercontent.com/36605644/183714943-7e35942b-b9c0-44b7-b5c1-3a779a7a4442.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183714943-7e35942b-b9c0-44b7-b5c1-3a779a7a4442.png" width=40%"></div>
 
 The audio capacitors are surface-mount too, despite being THT. Just cut their leads as shown:
 
-![image](https://user-images.githubusercontent.com/36605644/183715586-64163e43-1203-4fd5-bfdd-dd5283e8020e.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183715586-64163e43-1203-4fd5-bfdd-dd5283e8020e.png" width=40%"></div>
 
 Bend them down:
 
-![image](https://user-images.githubusercontent.com/36605644/183715672-c5fe7806-4cdd-4b12-ab26-b413e6687f6a.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183715672-c5fe7806-4cdd-4b12-ab26-b413e6687f6a.png" width=40%"></div>
 
 And attach on place. The blue/gray strip on them indicates the cathode (**minus** side). The other one goes on the plus! Make EXTRA sure that you haven't swapped their leads, they won't work properly.
 
-![image](https://user-images.githubusercontent.com/36605644/183715700-046d66cb-6333-450f-b6c0-ddc8cb5d73e1.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183715700-046d66cb-6333-450f-b6c0-ddc8cb5d73e1.png" width=40%"></div>
 
 One of last things to do is to connect the radio module with the SMA connector. There's a small IPX connector on it, so I grabbed myself a [small kit with a coaxial wire and an SMA antenna](https://aliexpress.com/item/1005001418963771.html). Cut it down to about 40mm length, or whatever is suitable for your setup:
 
-![image](https://user-images.githubusercontent.com/36605644/183717214-1bfa4375-c6c2-48d5-9294-1db98d3a5b06.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183717214-1bfa4375-c6c2-48d5-9294-1db98d3a5b06.png" width=40%"></div>
 
-![image](https://user-images.githubusercontent.com/36605644/183717283-1b7c9c80-eb31-4c67-955b-84fad334b53f.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183717283-1b7c9c80-eb31-4c67-955b-84fad334b53f.png" width=40%"></div>
 
 **Very carefully* strip the coaxial wire so the core and shield are exposed well. Make some kind of a "cross" shape as shown:
 
-![image](https://user-images.githubusercontent.com/36605644/183718356-3a2a0437-7646-4e5a-a6d9-9c114da70329.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183718356-3a2a0437-7646-4e5a-a6d9-9c114da70329.png" width=40%"></div>
 
 Tin it (and make sure to not make bridges!)
 
-![image](https://user-images.githubusercontent.com/36605644/183718540-b3da0b49-cad8-4a11-af1a-6d9dd10bb697.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183718540-b3da0b49-cad8-4a11-af1a-6d9dd10bb697.png" width=40%"></div>
 
 And solder it symmetrically, again make extra sure that the core isn't shorted to the shield. Use a multimeter to check it!
 
-![image](https://user-images.githubusercontent.com/36605644/183718604-6d133bb5-040c-46f1-85ed-5e1440b1ff6f.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183718604-6d133bb5-040c-46f1-85ed-5e1440b1ff6f.png" width=40%"></div>
 
 This is another checkpoint. Take some more haribos. We can boot up the Pi already! Make sure that your board looks just as this one:
 
-![image](https://user-images.githubusercontent.com/36605644/183721577-3c4e15c9-e584-4640-82dc-eafe48041f2f.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183721577-3c4e15c9-e584-4640-82dc-eafe48041f2f.png" width=40%"></div>
 
-![image](https://user-images.githubusercontent.com/36605644/183721666-6cfd5f9f-bd0e-4c31-869a-077332669591.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183721666-6cfd5f9f-bd0e-4c31-869a-077332669591.png" width=40%"></div>
