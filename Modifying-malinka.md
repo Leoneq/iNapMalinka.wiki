@@ -23,11 +23,13 @@ Because the project is licensed under CC BY NC SA 4.0, this means you can create
 * ✔️ usb c charging
 * ✔️ make a border in the case for matching
 * ✔️ isolate audio power from the board
-* ❌ <s>move to eagle instead of easyeda</s> fuck new eagle they broke it so much 
+* ❌ <s>move to eagle instead of easyeda</s> frick new eagle they broke it so much 
 * ❌ consider cm4 instead of zero2w - cm4 is an overkill for this
 * ❌ consider other pis such as mangopi - rpi is just popular and good and such
 * ❌ add a soundcard via i2s (cannot have spi1 and i2s at once)
 * ❌ merge usb user with usb charge into one usb c (would need an advanced USB controller)
+* ❌ consider a microcontroller instead of standalone adc - not everyone has a programmer
+* ❌ consider a better lcd - ips screen would take almost all pins, thus requiring a uc too
 * make an automated install script
 * also an os image would be nice
 
