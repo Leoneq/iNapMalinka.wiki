@@ -5,6 +5,32 @@ Access the hardware with your library or choice in your application.
 # Changing the case
 If you want to change the case then you can use .3mf or .f3d if you have Fusion. Remember to visit EasyEDA archive too, where you can find exact positions of buttons and joysticks on the PCB - just in case you'd like to design your own case from scratch. A common non-printed choice is lasercut plexi or wood. An expensive option would be CNC milling.
 
+# Forking the project
+Because the project is licensed under CC BY NC SA 4.0, this means you can create your own version of Malinka with heavy hardware mods, just as long as you follow the license. The list of improvements could be quite long, but one of the goals of the project is to make it affordable for beginners too. Just so you don't repeat, check what I tried to do:
+* ✔️ add test pads  
+* ✔️ change layout so the touch connector is in place  
+* ✔️ change cutout so triggers can be printed w/o supports  
+* ✔️ change power switch to smd one, and re-route battery charger
+* ✔️ change normal nrf to version with pa+lna
+* ✔️ improve pwm soundcard
+* ✔️ make layout symmetric (?)
+* ✔️ instead of using cutout, make a huge pad for the screen cable
+* ✔️ move the pi so it doesn't need to be cut
+* ✔️ remodel buttons as needed (guides, holes, flat shape)
+* ✔️ test parallel connection - useless, we stay with spi
+* ✔️ stereo sound output
+* ✔️ speaker enclosures 
+* ✔️ usb c charging
+* ✔️ make a border in the case for matching
+* ✔️ isolate audio power from the board
+* ❌ <s>move to eagle instead of easyeda</s> fuck new eagle they broke it so much 
+* ❌ consider cm4 instead of zero2w - cm4 is an overkill for this
+* ❌ consider other pis such as mangopi - rpi is just popular and good and such
+* ❌ add a soundcard via i2s (cannot have spi1 and i2s at once)
+* ❌ merge usb user with usb charge into one usb c (would need an advanced USB controller)
+* make an automated install script
+* also an os image would be nice
+
 # Software changes
 You can try to improve, change or add more functions to the main driver. For that, you'll need to build it from source.
 #TODO
