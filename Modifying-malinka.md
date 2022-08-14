@@ -34,3 +34,6 @@ Because the project is licensed under CC BY NC SA 4.0, this means you can create
 
 # Software changes
 You can try to improve, change or add more functions to the main driver. For that, you'll need to build it from source. As of the touch controller overlay, it uses polling instead of interrupts because of not enough GPIOs. Technically, a not so lazy engineer could move one button to the MCP3008, and use the freed pin as the FT6236 interrupt pin. You will need to change the overlay and recompile it too. 
+
+# i want to play megalovania too but the controls aren't working
+The default driver converts physical buttons into joystick buttons. The Sans Simulator can read only keyboard "Z" and "X" and arrows, so they just need to be rebinded. Seek uinput for further documentation, and recompile the driver from source.
