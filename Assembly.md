@@ -30,7 +30,7 @@ Optional, but really recommended:
 
 The Bill-Of-Materials is included in the repository. You will need two M2.5 screws with nuts and washers too for the assembly process. Don't remember about the SD card too!
 
-# Assembly
+# Soldering
 Before assembling process, make sure that you have everything you need - all parts and tools. The assembly process can take up to 6 hours, so prepare a cup of water and haribo bears too, just to keep you motivated during the process. Let's go!
 ## FFC connectors
 We will begin with the hardest part - just so if you screw up, you won't waste so much time. Preheat your soldering station to your favourite temperature. Mount your PCB so its rigid and you can solder it in a comfortable way. Apply a generous amount of solder flux on the pins.
