@@ -1,5 +1,13 @@
 # iNap malinka WIKI
 
-[Why iNap Malinka?](https://github.com/Leoneq/iNapMalinka/wiki/Why-iNap-Malinka%3F)
+[System installation](https://github.com/Leoneq/iNapMalinka/wiki/System-installation)
 
-[Installation](https://github.com/Leoneq/iNapMalinka/wiki/Installation)
+[Printing the case](https://github.com/Leoneq/iNapMalinka/wiki/Printing-the-case)
+
+[Assembly](https://github.com/Leoneq/iNapMalinka/wiki/Assembly)
+
+[User guide](https://github.com/Leoneq/iNapMalinka/wiki/User-guide)
+
+[Troubleshooting](https://github.com/Leoneq/iNapMalinka/wiki/Troubleshooting)
+
+[Modifying malinka](https://github.com/Leoneq/iNapMalinka/wiki/Modifying-malinka)
