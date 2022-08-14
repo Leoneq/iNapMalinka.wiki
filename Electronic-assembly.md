@@ -1,6 +1,6 @@
 # Needed tools
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183702449-c6f3fb2d-e3fe-41d1-b9b4-91c1cb5fd377.png" width=60%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183702449-c6f3fb2d-e3fe-41d1-b9b4-91c1cb5fd377.png" width=60%></div>
 
 To assemble the handheld, you will need both tools and soldering skills. It would be really cool if you had a hotair station - but in this tutorial I will show you how to assemble the Malinka just with a soldering iron. Tool checklist:
 * cutting pliers
@@ -26,7 +26,7 @@ Optional, but really recommended:
 
 # BOM
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183704973-146618c2-46a1-47fd-b507-26c418b1bcdf.png" width=70%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183704973-146618c2-46a1-47fd-b507-26c418b1bcdf.png" width=70%></div>
 
 The Bill-Of-Materials is included in the repository. You will need two M2.5 screws with nuts and washers too for the assembly process. Don't remember about the SD card too!
 
@@ -35,7 +35,7 @@ Before assembling process, make sure that you have everything you need - all par
 ## FFC connectors
 We will begin with the hardest part - just so if you screw up, you won't waste so much time. Preheat your soldering station to your favourite temperature. Mount your PCB so its rigid and you can solder it in a comfortable way. Apply a generous amount of solder flux on the pins.
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183706286-337e08de-aa53-4cd8-af7e-0482b7da70cf.png" width=50%"><img src="https://user-images.githubusercontent.com/36605644/183706627-da7c6fb5-0793-4d53-af47-1d8504cc4172.png" width=50%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183706286-337e08de-aa53-4cd8-af7e-0482b7da70cf.png" height=30%><img src="https://user-images.githubusercontent.com/36605644/183706627-da7c6fb5-0793-4d53-af47-1d8504cc4172.png" height=30%></div>
 
 Stick the connector on place, and align it so the pins are meeting pads almost perfectly. Take your time. If you are sure you did it well, solder one mounting pad on the side of the connector:
 
