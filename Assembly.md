@@ -206,3 +206,8 @@ This is another checkpoint. Take some more haribos. We can boot up the Pi alread
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183721577-3c4e15c9-e584-4640-82dc-eafe48041f2f.png" width=90%"></div>
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183721666-6cfd5f9f-bd0e-4c31-869a-077332669591.png" width=90%"></div>
+
+# Testing
+# Assembling the LCD
+# Mounting the case
+# Finishing touches
