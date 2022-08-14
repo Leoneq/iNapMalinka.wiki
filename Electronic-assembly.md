@@ -35,37 +35,37 @@ Before assembling process, make sure that you have everything you need - all par
 ## FFC connectors
 We will begin with the hardest part - just so if you screw up, you won't waste so much time. Preheat your soldering station to your favourite temperature. Mount your PCB so its rigid and you can solder it in a comfortable way. Apply a generous amount of solder flux on the pins.
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183706286-337e08de-aa53-4cd8-af7e-0482b7da70cf.png" width=40%><img src="https://user-images.githubusercontent.com/36605644/183706627-da7c6fb5-0793-4d53-af47-1d8504cc4172.png" width=45%></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183706627-da7c6fb5-0793-4d53-af47-1d8504cc4172.png" width=70%></div>
 
 Stick the connector on place, and align it so the pins are meeting pads almost perfectly. Take your time. If you are sure you did it well, solder one mounting pad on the side of the connector:
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707008-79015ad1-c477-45a4-ba73-0aafff51260d.png" width=60%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707008-79015ad1-c477-45a4-ba73-0aafff51260d.png" width=70%"></div>
 
 Solder the other side too, and again check if nothing moved. If you think everything's fine, then apply solder on all the pins. Basically, you want to make a huge solder bridge like here:
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707295-8baa8120-eb71-4d1c-ac12-e394190aa6ba.png" width=60%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707295-8baa8120-eb71-4d1c-ac12-e394190aa6ba.png" width=70%"></div>
 
 Don't panic if it looks ugly, everything's under control! Take the desoldering wire, and slide it across all the pins. Remember to cut down tinned fragments, and apply more flux if needed.
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707808-d336baa8-5a89-48eb-a499-0a7bafebc0cd.png" width=60%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707808-d336baa8-5a89-48eb-a499-0a7bafebc0cd.png" width=70%"></div>
 
 Once finished, it should look quite neat already. Make sure if there aren't any bridges left, and if so, remove them.
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707990-679379e3-f019-415d-9355-557aeb496421.png" width=60%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707990-679379e3-f019-415d-9355-557aeb496421.png" width=70%"></div>
 
 After this step, the connector is basically soldered. Now we need to clean the remaining flux - apply a lot of IPA alcohol, and use brush and cloth to remove the remaining flux. It should be removed from the connector, pins, and of course - brush the inside of the connector too. A good approach is to put some alcohol inside, wait a second, and apply some compressed air inside. No flux can remain inside the connector! Remember to flip the lever during cleaning too.
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183708281-df457b97-e6fb-41e8-abe4-7ba2ac1c6dcb.png" width=60%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183708281-df457b97-e6fb-41e8-abe4-7ba2ac1c6dcb.png" width=70%"></div>
 
 Once finished, the connector should look pretty well, and no flux should be visible. 
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183708721-3eb1828c-b8c8-4fb0-89b8-c773964021e6.png" width=60%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183708721-3eb1828c-b8c8-4fb0-89b8-c773964021e6.png" width=70%"></div>
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183708737-d713f1f8-480a-4619-8ff1-ae8125ab58b4.png" width=60%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183708737-d713f1f8-480a-4619-8ff1-ae8125ab58b4.png" width=70%"></div>
 
 Congratulations, if you made it so far! Take a break, eat a haribo bear. There are only 3 smaller connectors left!! Repeat the process for them too, but if you feel confident, try soldering them just by applying only necessary amount of solder. Use magnifier or your phone if you need to see connections more clearly, as I do:
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183709258-7ae6c179-b4a5-430f-8eb1-16398fc769e3.png" width=60%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183709258-7ae6c179-b4a5-430f-8eb1-16398fc769e3.png" width=70%"></div>
 
 ## Raspberry Pi
 Once we are done with them, the hardest part is over. Time for the semi-hard part - the Raspberry Pi. Don't mind that my Pi is cut in the corner, you **don't** need to do it. Mount the Pi on it's place using two screws, washers are necessary to not damage the PCB!
