@@ -195,20 +195,20 @@ One of last things to do is to connect the radio module with the SMA connector. 
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183717283-1b7c9c80-eb31-4c67-955b-84fad334b53f.png" width=40%"></div>
 
-**Very carefully* strip the coaxial wire so the core and shield are exposed well. Make some kind of a "cross" shape as shown:
+*Very carefully* strip the coaxial wire so the core and shield are exposed well. Make some kind of a "cross" shape as shown:
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183718356-3a2a0437-7646-4e5a-a6d9-9c114da70329.png" width=40%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183718356-3a2a0437-7646-4e5a-a6d9-9c114da70329.png" width=60%"></div>
 
 Tin it (and make sure to not make bridges!)
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183718540-b3da0b49-cad8-4a11-af1a-6d9dd10bb697.png" width=40%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183718540-b3da0b49-cad8-4a11-af1a-6d9dd10bb697.png" width=60%"></div>
 
 And solder it symmetrically, again make extra sure that the core isn't shorted to the shield. Use a multimeter to check it!
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183718604-6d133bb5-040c-46f1-85ed-5e1440b1ff6f.png" width=40%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183718604-6d133bb5-040c-46f1-85ed-5e1440b1ff6f.png" width=60%"></div>
 
 This is another checkpoint. Take some more haribos. We can boot up the Pi already! Make sure that your board looks just as this one:
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183721577-3c4e15c9-e584-4640-82dc-eafe48041f2f.png" width=40%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183721577-3c4e15c9-e584-4640-82dc-eafe48041f2f.png" width=90%"></div>
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183721666-6cfd5f9f-bd0e-4c31-869a-077332669591.png" width=40%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183721666-6cfd5f9f-bd0e-4c31-869a-077332669591.png" width=90%"></div>
