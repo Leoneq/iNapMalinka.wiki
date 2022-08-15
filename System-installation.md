@@ -1,23 +1,12 @@
 # System image or manual installation
 The recommended way to install OS onto the Malinka is to install a provided OS image available here. It's as simple as burning the image on an SD card using your favourite software, and it's all. However, if for any reason you wish to install everything on your pure RetroPie install, this guide will show you what to do.
 
-# Choosing the OS
-The most suitable OS would be RetroPie, although it's possible to install [Raspbian](https://www.raspberrypi.com/software/operating-systems/) or other OS. If you don't want to run custom scripts, you may want to take look at [Lakka](https://www.lakka.tv). In this guide we will use RetroPie as it runs both games *and* custom scripts, and already has builtin many benefits like RetroArch.
-
-Get an image from [here](https://retropie.org.uk/download/) and choose the option for your Pi (probably Zero 2W). Install it on your SD card as you always do, for example with [balenaEtcher](https://www.balena.io/etcher/).
-
 # Enabling SSH
 We want to run the Pi in headless mode, that is without screen nor keyboard. To do this, the Pi must connect to Wifi automatically and enable SSH connection. After burning your SD card, you should see a "boot" partition - copy files "ssh" (note the lack of extension) and "wpa_supplicant.conf". 
 
 ![image](https://user-images.githubusercontent.com/36605644/183885306-a4845190-8052-432f-99c8-e1fabf36dc18.png)
 
 ![image](https://user-images.githubusercontent.com/36605644/183885343-3791a66a-d178-4ba4-b2a3-7f314704fde1.png)
-
-Open the latter file and  update country code, ssid and password. Insert the card into Pi, and after few minutes it should be visible in your local net (you can either log into your router and see connected devices, or use an [IP Scanner](https://www.advanced-ip-scanner.com)). 
-Use any SSH of your choice: PuTTy, Bitvise SSH or Windows builtin SSH. 
-Log in with password "raspberry", and change it if you want. You should see a screen like this:
-
-![image](https://user-images.githubusercontent.com/36605644/174088933-b08761f4-0888-4aaa-b807-c0eca600544d.png)
 
 # Enabling Windows network access (optional)
 With this step you'll be able to see your Pi system as any other folder in Windows, thanks to Samba:
@@ -41,6 +30,7 @@ directory mask = 0755
 force user = pi
 ```
 at the very bottom of the file. Save, reboot the system and after typing `\\RETROPIE` in File Explorer, the root folder should be visible.
+(note: if you want, you can replace the pi user with root: `force user = root`)
 
 ![image](https://user-images.githubusercontent.com/36605644/174091651-149f6bf4-ad5f-47d1-b4c9-3563675d831c.png)
 
