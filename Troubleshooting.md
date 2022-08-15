@@ -10,6 +10,13 @@ It could be either connection or software problem. If you're sure that connector
 You can try to run the driver manually with ``sudo (file) &``.
 ### The display flickers and shows artifacts.
 That means your display isn't as fast as others are. Sadly all you can do is to rebuild the driver with lower higher speed divider - you may want to read the official driver guide here.
+### The touch panel isn't working at all
+Type in `dmesg | grep ft` to show all boot messages related to `ft`. If you get something like this:
+
+![image](https://user-images.githubusercontent.com/36605644/184615500-f7f3165c-e277-4038-818f-9344faba2e4f.png)
+
+Your touch panel isn't connected properly. Check once again if your ribbon is attached properly and connector soldered as it should be.
+
 # Raspberry Pi
 ### The Pi doesn't boot
 Make sure that more than 3.3v are applied to 5v pins - a charged battery should provide 4.2v. Remember to flip the switch, insert SD card, and again, check connections.
@@ -18,7 +25,10 @@ Make sure that more than 3.3v are applied to 5v pins - a charged battery should 
 Check again your config.txt file. You should see a headphone device after typing in ``aplay -l`` command.
 If you still don't get any sound, check connections, and type in ``alsamixer`` to change the volume manually. If you're sure all of that is correct, check your speakers, amplifier, try to detect where signal is lost.
 ### The sound is awful
-yes.
+Type in `alsamixer -D equal` to show an equalizer:
+![image](https://user-images.githubusercontent.com/36605644/184619747-9fd937f4-7800-425d-b8d4-08418372dd03.png)
+While playing a sound, adjust it as needed.
+
 # Buttons and joysticks
 ### Buttons are laggy
 Make sure that button contacts are clean, wipe them with IPA alcohol again. If you feel they're not working well, it may be a poor print quality or lack of postprocessing.
