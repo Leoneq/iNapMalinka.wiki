@@ -9,7 +9,7 @@ Create a new `.sh` file in `/home/pi/RetroPie/roms/apps` directory. You want to 
 ```
 echo "My custom application!"
 
-# run an X server
+# run an X server in a screen instance
 sudo screen -dmS X Xorg -config /etc/X11/X.conf -nocursor :3
 export DISPLAY=:3
 
