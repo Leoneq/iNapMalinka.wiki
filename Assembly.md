@@ -76,7 +76,8 @@ The Pi is surface-mount here, which means that soldering it will be quite differ
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183710273-c8f56247-7bc9-4fd5-a4cd-28fe45b20867.png" width=60%"></div>
 
-Remember to clean it from remaining flux, using IPA, cloth and brush. Once you think you're done - you **must** check if you have soldered all pads correctly. Use some common pins and exposed pads for that, and check along with this list (first 3.3v pin is the square one):
+Remember to clean it from remaining flux, using IPA, cloth and brush. This is also a good moment to desolder the power USB, as we don't need this one. Do it *very carefully*.
+Once you think you're done - you **must** check if you have soldered all pads correctly. Use some common pins and exposed pads for that, and check along with this list (first 3.3v pin is the square one):
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183711183-3fa64f4e-8b86-4df5-a7d6-10d65c1116e6.png" width=60%"></div>
 
@@ -208,6 +209,29 @@ This is another checkpoint. Take some more haribos. We can boot up the Pi alread
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183721666-6cfd5f9f-bd0e-4c31-869a-077332669591.png" width=90%"></div>
 
 # Testing
+If you feel confident about your beautiful work, insert the SD card you prepared earlier. If everything goes fine, the green LED should start blinking. If not, well... welcome to the club of having a fried pi. 
+
+Just kidding, check if you connected the battery properly, your SD card is all good, and try to maybe flip the switch. Once you finally got your Pi working, log in via the SSH and type in `sudo shutdown now`. After a minute or two, flip the switch off and remove the battery.
 # Assembling the LCD
+Everything you see is exposed and goes under the screen, you *must* hide with a piece of kapton tape. Audio jack, all test pads, as well as part of the USB C connector. Stick some double-sided tape too:
+
+![image](https://user-images.githubusercontent.com/36605644/185246637-0da13fb3-c8d9-4cda-a259-9b186f18a2d3.png)
+
+Do similar thing for the battery.
+
+![image](https://user-images.githubusercontent.com/36605644/185246748-0f686146-2ed6-46db-979b-1879c47d28e3.png)
+
+Now, open the connector levers and very carefully slide the large ribbon through the hole. Use tweezers to push it inside the connector, and once it's properly aligned - close the lever. Do similar thing with the smaller ribbon too. The backside of the PCB should look like this:
+
+![image](https://user-images.githubusercontent.com/36605644/185246988-b02fb5f6-032c-4352-9379-777fc9e03a10.png)
+
+But don't stick the screen yet, we will do it soon! 
+One of the last things to do, is to prepare the speakers. Cut the wire on one speaker so it matches the shorter one on the picture below, and use those wires to expand the second speaker. Once you're done, twist the wires so they look just like in the reference below. The shorter speaker goes to SPK_L and longer one to SPK_R.
+
+(todo!)
+
+Aaaaaaand we're done! Insert the battery and turn the Malinka on. If you can see that the screen shows EmulationStation after few seconds, there's nothing left but to attach it with the double-sided tape. If you don't see any picture, head to troubleshooting page.
+
 # Mounting the case
+
 # Finishing touches
