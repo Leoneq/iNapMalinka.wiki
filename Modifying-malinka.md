@@ -2,6 +2,15 @@
 Since there is some space left (not much, but still), you can still connect almost any module via I2C. These pins are already used for the touchscreen, so the address 0x38 is already reserved. Solder wires at the bottom side of the board to SDA and SCL pads, also C16 for power. Example modules can be pressure/temperature sensors, a small OLED screen, colour sensor or maybe even a microcontroller. 
 Access the hardware with your library of choice in your application.
 
+# Adjusting the hardware
+### Changing LED brightness
+The resistors responsible for LEDs are R28 and R27, both 1kΩ.
+### Changing backlight brightness
+To lower the maximum brightness, desolder one of R13, R14, R15 or R16 as theyre all connected in parallel, creating a 2,5Ω resistor. Making it even lower  resistance could damage the brightness, so you must know what you're doing!
+### Changing audio filters
+The DAC "converter", consisting of two RC filters, have been adjusted to output frequencies from 23Hz to 18kHz. The output gets additionally filtered as recommended in the [PAM8403 datasheet](https://www.mouser.com/datasheet/2/115/PAM8403-247318.pdf), however you can replace the 1uF (C10 and C12) with 470nF caps.
+### EMI filter
+L1-L4 and C4, C5, C3 and C6 create an EMI (electromagnetic interference) filter, but normally it's not needed. I don't recommend to solder it, as it made my audio quality even worse. Do it if you actually can hear EMI.
 # Changing the case
 If you want to change the case then you can use .3mf or .f3d source you have Fusion. Remember to visit EasyEDA archive too, where you can find exact positions of buttons and joysticks on the PCB - just in case you'd like to design your own case from scratch. A common non-printed choice is lasercut plexi or wood. An expensive option would be CNC milling.
 There is a 4" IPS screen that utilizes DSI interface, which uses basically all pins on the pi, but iirc leaves I2C - a great path is someone would like to make a proper handheld, instead of a radio remote.
@@ -36,4 +45,4 @@ Because the project is licensed under CC BY NC SA 4.0, this means you can create
 You can try to improve, change or add more functions to the main driver. For that, you'll need to build it from source. As of the touch controller overlay, it uses polling instead of interrupts because of not enough GPIOs. Technically, a not so lazy engineer could move one button to the MCP3008, and use the freed pin as the FT6236 interrupt pin. You will need to change the overlay and recompile it too. 
 
 # i want to play megalovania too but the controls aren't working
-The default driver converts physical buttons into joystick buttons. The Sans Simulator can read only keyboard "Z" and "X" and arrows, so they just need to be rebinded. Seek uinput for further documentation, and recompile the driver from source.
+The default driver converts physical buttons into joystick buttons. However, I included a special driver next to the default driver just for that reason - just change the driver in `/etc/rc.local`!
