@@ -10,7 +10,7 @@ The "Light and Versatile Embedded Graphics Library", LVGL for short, is a powerf
 ## Setting up the environment
 We will create a GUI application on a PC simulator, and then port it to Raspberry. If you want, you can program directly on Raspberry too, but the compile time can be significantly longer. 
 
-Head to (their wiki page)[https://docs.lvgl.io/master/get-started/platforms/pc-simulator.html] and install the simulator depending on your platform, and IDE. 
+Head to [their wiki page][https://docs.lvgl.io/master/get-started/platforms/pc-simulator.html] and install the simulator depending on your platform, and IDE. 
 !! todo because i need working lcd for that 
 
 # Setting up the test platform
