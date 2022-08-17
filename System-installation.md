@@ -1,5 +1,5 @@
 # System image or manual installation
-The recommended way to install the OS onto the Malinka is to install a provided OS image available here. It's as simple as burning the image onto an SD card using your favorite software, and that's all. However, if for any reason you wish to install everything on your pure RetroPie install, this guide will show you what to do.
+The recommended way to install the OS onto the Malinka is to install a provided OS image available here (todo!). It's as simple as burning the image onto an SD card using your favorite software, and that's all. However, if for any reason you wish to install everything on your pure RetroPie install, [this guide](https://github.com/Leoneq/iNapMalinka-code) will show you what to do.
 
 # Enabling SSH
 We want to run the Pi in headless mode, which means without screen or keyboard. To do this, the Pi must connect to Wifi automatically and enable SSH connection. After burning your SD card, you should see a "boot" partition - copy the files "ssh" (note the lack of extension) and "wpa_supplicant.conf". 
@@ -7,6 +7,18 @@ We want to run the Pi in headless mode, which means without screen or keyboard. 
 ![image](https://user-images.githubusercontent.com/36605644/183885306-a4845190-8052-432f-99c8-e1fabf36dc18.png)
 
 ![image](https://user-images.githubusercontent.com/36605644/183885343-3791a66a-d178-4ba4-b2a3-7f314704fde1.png)
+
+# Logging to SSH
+If you did this before, log in to your Pi using default login `pi` and password `raspberry`. If not, open your terminal app (I use Windows Terminal) and connect with SSH. You need to know the IP address of your Pi, which you can either check on your router page, or using an [IP Scanner](https://www.advanced-ip-scanner.com/). On Windows, you can connect with `ssh pi@your-pi-address` and then typing in the password. You should see a screen like this:
+
+![image](https://user-images.githubusercontent.com/36605644/185241175-eb9f7878-7004-4f51-9646-326202665b12.png)
+
+Which means everything is set correctly! The last thing to do is to run:
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+to fetch latest software, as the source image could be quite old.
 
 # Enabling Windows network access (optional)
 With this step you'll be able to see your Pi system just like any other folder in Windows, thanks to Samba:
@@ -34,7 +46,7 @@ Save, reboot the system and after typing `\\RETROPIE` in File Explorer, the root
 
 ![image](https://user-images.githubusercontent.com/36605644/174091651-149f6bf4-ad5f-47d1-b4c9-3563675d831c.png)
 
-# config.txt
+And that's everything you need if you installed the OS from prepared image. Good luck with the next step!
 
 
 
