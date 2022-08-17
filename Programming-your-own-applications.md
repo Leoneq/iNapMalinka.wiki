@@ -1,6 +1,6 @@
 The main destiny of Malinka is to be a radio transmitter. You can write your application in any language you want: C, C++, Python, or even Java. You can also use any GUI library. But to keep things simple, my recommendations are:
 * [RF24](https://github.com/nRF24/RF24) library, because it works on both RPi and microcontrollers flawlessly
-* [LVGL]](https://lvgl.io)
+* [LVGL](https://lvgl.io)
 * [Nuklear](https://github.com/Immediate-Mode-UI/Nuklear) instead of LVGL, if you want a lightweight library
 
 Note that both RF24 and LVGL can be programmed in C and Python! I will show an example of creating a robot arm interface, using NRF24L01 and Arduino. Quoting a famous electrician, *let's get started!*
