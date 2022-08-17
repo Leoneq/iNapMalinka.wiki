@@ -1,12 +1,12 @@
-The main destiny of Malinka is to be a radio transmitter. You can write the application in any language you want: C, C++, Python, or even Java. You can also use any GUI library. But to keep things simple, my recommendations are:
+The main destiny of Malinka is to be a radio transmitter. You can write your application in any language you want: C, C++, Python, or even Java. You can also use any GUI library. But to keep things simple, my recommendations are:
 * [RF24](https://github.com/nRF24/RF24) library, because it works on both RPi and microcontrollers flawlessly
-* [LVGL]](https://lvgl.io) instead of Nuklear if you want a 
+* [LVGL]](https://lvgl.io)
 * [Nuklear](https://github.com/Immediate-Mode-UI/Nuklear) instead of LVGL, if you want a lightweight library
 
-Note that both RF24 and LVGL can be programmed in C and Python! I will show an example of creating a robot arm interface, using NRF24L01 and Arduino. Quoting the famous electrician, *let's get started!*
+Note that both RF24 and LVGL can be programmed in C and Python! I will show an example of creating a robot arm interface, using NRF24L01 and Arduino. Quoting a famous electrician, *let's get started!*
 
 # What is LVGL
-The "Light and Versatile Embedded Graphics Library", so LVGL in short, is a powerful GUI library (and is also opensource!) It can run just on 16kB RAM, and still offers beautiful GUI effects and animations known from "desktop" UI libraries. It can work on pretty *any* platform, and porting is quite easy. There's also drag-and-drop editor for GUIs, and a PC simulator which we will use. 
+The "Light and Versatile Embedded Graphics Library", LVGL for short, is a powerful, opensource GUI library. It can run on just 16kB RAM, and still offers beautiful GUI effects and animations known from "desktop" UI libraries. It can work on pretty much *any* platform, and porting is quite easy. There's also a drag-and-drop editor for GUIs, and a PC simulator which we will use. 
 ## Setting up the environment
 We will create a GUI application on a PC simulator, and then port it to Raspberry. If you want, you can program directly on Raspberry too, but the compile time can be significantly longer. 
 
@@ -14,7 +14,7 @@ Head to (their wiki page)[https://docs.lvgl.io/master/get-started/platforms/pc-s
 !! todo because i need working lcd for that 
 
 # Setting up the test platform
-The test platform is going to consist of an Arduino, just because of popularity. Anything else, such as STM32, ESP32 would be fine as well.
+The test platform is going to consist of an Arduino, just because of popularity. Anything else, such as STM32 or ESP32, would be fine as well.
 The microcontroller will take care of three servos, a relay with an electromagnet as output devices, and a switch and a BMP180 sensor as input devices. 
 The remote (Malinka) will send data to the microcontroller every time the input from user changes (such as the servo angle), and the sensor data will be sent to the remote every one second. Essentially, if you want to make a similar platform you will need:
 * a microcontroller of choice
