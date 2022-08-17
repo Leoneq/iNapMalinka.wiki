@@ -35,51 +35,6 @@ Save, reboot the system and after typing `\\RETROPIE` in File Explorer, the root
 ![image](https://user-images.githubusercontent.com/36605644/174091651-149f6bf4-ad5f-47d1-b4c9-3563675d831c.png)
 
 # config.txt
-In this file we will activate the following things:
-* auxiliary SPI with two devices,
-* disable main SPI,
-* change the right screen resolution
-Open the file with `sudo nano /boot/config.txt` or open it manually.
-### Enabling SPI
-The auxiliary SPI is used for the radio and ADC converter. Add `dtoverlay=spi1-2cs` and **make sure to comment** `#dtparam=spi=on`.
-We will use a custom SPI driver for that.
-### Changing screen resolution
-Add following lines:
-```
-hdmi_force_hotplug=1
-hdmi_group=2
-hdmi_mode=87
-hdmi_cvt=480 320 60 1 0 0 0 
-```
-First line forces an HDMI output even if nothing's connected physically. Second and third line forces a "blank" display mode, which we define as 480x320@60fps picture.
-
-Save and reboot. `ls /dev/ | grep spi` should output two SPI devices:
-
-![image](https://user-images.githubusercontent.com/36605644/174094449-c7a09ce8-30f8-4da0-b5c7-4ad2e2984d57.png)
-
-Which means everything is set correctly.
-
-# Autostartup
-
-During the boot of the system two files must be started: LCD driver and joystick driver. Open the file rc.local with `sudo nano /etc/rc.local` and add:
-```
-sudo /home/pi/fbcp-ili9341/build/fbcp-ili9341 &
-sudo /home/pi/radio/main &
-```
-(TODO)
-
-# Installing the X environment
-
-To run custom scripts/apps, you will probably need an X Server unless you need only text mode.
-```
-sudo apt-get install xserver-xorg
-# to test it
-Xorg -config /etc/X11/X.conf :3
-export DISPLAY=:3
-# execute/run apps like xcowsay to test if it works
-```
-
-
 
 
 
