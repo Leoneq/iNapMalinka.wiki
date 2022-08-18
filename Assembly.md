@@ -219,7 +219,7 @@ Everything you see is exposed and goes under the screen, you *must* hide with a 
 
 Do similar thing for the battery.
 
-![image](https://user-images.githubusercontent.com/36605644/185246748-0f686146-2ed6-46db-979b-1879c47d28e3.png)
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/185246748-0f686146-2ed6-46db-979b-1879c47d28e3.png" width=40%"></div>
 
 Now, open the connector levers and very carefully slide the large ribbon through the hole. Use tweezers to push it inside the connector, and once it's properly aligned - close the lever. Do similar thing with the smaller ribbon too. The backside of the PCB should look like this:
 
