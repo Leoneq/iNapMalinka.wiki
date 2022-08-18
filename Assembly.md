@@ -164,11 +164,11 @@ Solder the resistors too. Follow the schematic to check all components' places!
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183714768-36938734-e8f4-47a3-a17f-3ec99a77c3ed.png" width=40%"></div>
 
-Continue soldering the passive components, and don't forget about D1 in top left corner. A note here though, DO NOT solder L1, L2, L3 and L4, but short them as shown:
+Continue soldering the passive components, and don't forget about D1 in top left corner. A note here though, DO NOT solder L1-L4, C3-C6 but short them as shown:
 
-<div align="center"><img src="https://user-images.githubusercontent.com/36605644/183720825-ddfaeccd-3714-42fb-99a5-eca609c146f8.png" width=40%"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/36605644/185375031-2d0da134-1bd5-498c-af71-0dc2fc64a52d.png" width=40%"></div>
 
-Keep L1-L4 in case where your audio would be poor quality.
+Keep those elements in case where your audio would be poor quality.
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183714943-7e35942b-b9c0-44b7-b5c1-3a779a7a4442.png" width=40%"></div>
 
@@ -228,9 +228,9 @@ Now, open the connector levers and very carefully slide the large ribbon through
 But don't stick the screen yet, we will do it soon! 
 One of the last things to do, is to prepare the speakers. Cut the wire on one speaker so it matches the shorter one on the picture below, and use those wires to expand the second speaker. Once you're done, twist the wires so they look just like in the reference below. The shorter speaker goes to SPK_L and longer one to SPK_R.
 
-(todo!)
+![image](https://user-images.githubusercontent.com/36605644/185375666-16a858a3-1bfd-4f8a-b45a-79d2938ce871.png)
 
-Aaaaaaand we're done! Insert the battery and turn the Malinka on. If you can see that the screen shows EmulationStation after few seconds, there's nothing left but to attach it with the double-sided tape. If you don't see any picture, head to troubleshooting page.
+Aaaaaaand we're done! Insert the battery and turn the Malinka on. If you can see that the screen shows EmulationStation after few seconds, there's nothing left but to attach it with the double-sided tape. If you don't see any picture, head to the troubleshooting page.
 
 # Mounting the case
 
