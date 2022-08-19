@@ -120,7 +120,7 @@ Remember to take your time, and apply a lot of flux. Repeat the process for U7, 
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713045-480f5a81-b717-4569-98e4-7a81b6b2c762.png" width=40%"></div>
 
-Now we will attach the radio module. Once again, tin and align using one pad: 
+Now we will attach the radio module. If you don't want to use radio at all, you can omit soldering it, as well as the SMA connector. Once again, tin and align using one pad: 
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713257-84786e16-2214-49e7-a0c8-9b7e84667ac4.png" width=60%"></div>
 
