@@ -10,6 +10,6 @@
 
 [Troubleshooting](https://github.com/Leoneq/iNapMalinka/wiki/Troubleshooting)
 
-[Modifying malinka](https://github.com/Leoneq/iNapMalinka/wiki/Modifying-malinka)
+[Mods](https://github.com/Leoneq/iNapMalinka/wiki/Mods)
 
 [Programming your own applications](https://github.com/Leoneq/iNapMalinka/wiki/Programming-your-own-applications)
