@@ -11,6 +11,8 @@ To lower the maximum brightness, desolder one of R13, R14, R15 or R16 as theyre 
 The DAC "converter", consisting of two RC filters, have been adjusted to output frequencies from 23Hz to 18kHz. The output gets additionally filtered as recommended in the [PAM8403 datasheet](https://www.mouser.com/datasheet/2/115/PAM8403-247318.pdf), however you can replace the 1uF (C10 and C12) with 470nF caps.
 ### EMI filter
 L1-L4 and C4, C5, C3 and C6 create an EMI (electromagnetic interference) filter, but normally it's not needed. I don't recommend to solder it, as it made my audio quality even worse. Do it if you actually can hear EMI.
+### Internal antenna
+Technically, instead of attaching an external antenna, one could just connect a long wire to act as an antenna (something like wi-fi antenna in laptops). Not tested.
 # Changing the case
 If you want to change the case then you can use .3mf or .f3d source you have Fusion. Remember to visit EasyEDA archive too, where you can find exact positions of buttons and joysticks on the PCB - just in case you'd like to design your own case from scratch. A common non-printed choice is lasercut plexi or wood. An expensive option would be CNC milling.
 There is a 4" IPS screen that utilizes DSI interface, which uses basically all pins on the pi, but iirc leaves I2C - a great path is someone would like to make a proper handheld, instead of a radio remote.
