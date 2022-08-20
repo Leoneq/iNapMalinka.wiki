@@ -10,6 +10,3 @@ Printing triggers is a bit tricky. The blue cubes are forced supports - so after
 
 # Postprocessing
 If you see any collapsed bridge in the shell, you may need to remove it. Same for trigger holes - if they've clogged with filament and are too small, I'd recommend drilling them a little with dremel if possible. You'll need to make a small hole for the LED - make it somewhere between audio jack and usb holes, it doesn't need to be aligned perfectly. The case is assembled with screws, so you need 4 inserts - M2x3x3 to be exact. Heat up your soldering iron and gently press them into holes. Don't press them all the way, when they're still hot press them with a piece of metal. That technique will make sure to insert them all straight, and without any bumps on the surface.
-
-# Any alternatives?
-I'm not going to prepare acrylic/wooden case because it would simply break the design. You can order a 3D print, or ask a friend if you don't have a 3D printer. Of course nothing stops you from going without any case.
