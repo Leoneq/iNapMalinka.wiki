@@ -2,7 +2,7 @@
 The recommended way to install the OS onto the Malinka is to install a provided OS image available here (todo!). It's as simple as burning the image onto an SD card using your favorite software, and that's all. However, if for any reason you wish to install everything on your pure RetroPie install, [this guide](https://github.com/Leoneq/iNapMalinka-code) will show you what to do.
 
 # Enabling SSH
-We want to run the Pi in headless mode, which means without screen or keyboard. To do this, the Pi must connect to Wifi automatically and enable SSH connection. After burning your SD card, you should see a "boot" partition - copy the files "ssh" (note the lack of extension) and "wpa_supplicant.conf". 
+After you burned your system image, we need to enable SSH connection and tell Raspberry to which wifi connect. After burning your SD card, you should see a "boot" partition - copy the files "ssh" (note the lack of extension) and "wpa_supplicant.conf". Open the latter file and remember to update your country, SSID and password!
 
 ![image](https://user-images.githubusercontent.com/36605644/183885306-a4845190-8052-432f-99c8-e1fabf36dc18.png)
 
