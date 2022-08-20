@@ -9,6 +9,7 @@ Additionally:
 * to change the volume, press System+L or R
 * to mute/unmute the sound, press System+A
 * to force a system shutdown, press System+B
+* to hide/show overlay, press System+X
 
 ## Connectors
 * plugging in headphones automatically turns off the speakers
