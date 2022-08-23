@@ -33,7 +33,7 @@ The Bill-Of-Materials is included in the repository. You will also need two M2.5
 # Soldering
 Before starting the assembly process, make sure that you have everything you need - all parts and tools. The assembly process can take up to 6 hours, so prepare a cup of water and haribo bears too, just to keep you motivated during the process. Let's go!
 ## FFC connectors
-We will begin with the hardest part - just so if you screw up, you won't waste as much time. Preheat your soldering station to your favorite temperature. Mount your PCB so it's rigid and you can solder it in a comfortable way. Apply a generous amount of solder flux on the pins.
+We will begin with the hardest part - just so if you screw up, you won't waste as much time. Preheat your soldering station to your favorite temperature. Mount your PCB so it's rigid and so you can solder it in a comfortable way. Apply a generous amount of solder flux on the pins.
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183706627-da7c6fb5-0793-4d53-af47-1d8504cc4172.png" width=70%></div>
 
@@ -53,7 +53,7 @@ Once finished, it should look quite neat already. Make sure if there aren't any 
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707990-679379e3-f019-415d-9355-557aeb496421.png" width=70%"></div>
 
-After this step, the connector is basically soldered. Now we need to clean the remaining flux - apply a lot of IPA alcohol, and use a brush and some cloth to remove the remaining flux. It should be removed from the connector, pins, and of course be sure to brush the inside of the connector too. A good approach is to put some alcohol inside, wait a second, and then spray some compressed air inside. No flux can remain inside the connector! Remember to flip the lever during cleaning too.
+After this step, the connector is basically soldered. Now we need to clean the remaining flux - apply a lot of IPA alcohol, and use a brush and some cloth to remove the remaining flux. It should be removed from the connector and pins, and of course be sure to brush the inside of the connector too. A good approach is to put some alcohol inside, wait a second, and then spray some compressed air inside. No flux can remain inside the connector! Remember to flip the lever during cleaning too.
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183708281-df457b97-e6fb-41e8-abe4-7ba2ac1c6dcb.png" width=70%"></div>
 
@@ -112,11 +112,11 @@ Mount and align the IC properly. Spot that the dots are indicating the first pin
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183712727-3a21bdce-056f-41b5-9f78-bf066c1a6633.png" width=40%"></div>
 
-Solder the other corner, and all remaining pins. As you can see, my IC twisted a little but its fine as long as connections are correct:
+Solder the other corner, and all the remaining pins. As you can see, my IC twisted a little but it's fine as long as connections are correct:
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183712859-510fa10c-06a1-4292-a4d5-dfcb813af0a3.png" width=40%"></div>
 
-Remember to take your time, and apply a lot of flux. Repeat the process for U7, Q1, U1 and U2:
+Remember to take your time, and apply a lot of flux. Repeat the process for the U7, Q1, U1 and U2:
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713045-480f5a81-b717-4569-98e4-7a81b6b2c762.png" width=40%"></div>
 
@@ -128,13 +128,13 @@ Apply even more flux, and when pressing the module into the main board, solder t
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713442-0c6e3dc1-3b7f-42e4-8e4a-8cabcfccced0.png" width=60%"></div>
 
-Solder the rest of the pins, and voila! This is the result you should so far:
+Solder the rest of the pins, and voila! This is the result you should have so far:
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713616-6d0e90d4-e514-49df-9d2b-acfb0439c0a1.png" width=60%"></div>
 
 ## Connectors
 
-It's time to solder the connectors. The process is quite repeatitive, as again, we need to attach the connector using one pad,
+It's time to solder the connectors. The process is quite repetitive, as again, we need to attach the connector using one pad.
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713769-530e88ad-d4d0-4b6e-adea-b1136debf76c.png" width=60%"></div>
 
@@ -142,11 +142,11 @@ Solder other pads (but for this USB-C connector, they *must* remain flat as LCD 
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713898-a146aaa6-9348-4fc4-9afb-4d4a182b4a23.png" width=60%"></div>
 
-And all you need to do is to tin other pins as well.
+And all you need to do is tin other pins as well.
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183714050-65a5185a-4c9a-44a5-a72d-6a8f43f4b1a5.png" width=60%"></div>
 
-Make similar thing with the SMA connector. It's meant to be mount on the edge, but on thicker boards - so make sure it's flat on the radio side, and "floating" on the screen side:
+Make a similar thing with the SMA connector. It's meant to be mounted on the edge of thicker boards, so make sure it's flat on the radio side, and "floating" on the screen side:
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183717755-b9731446-968f-4e1c-9627-d8dc6234984c.png" width=60%"></div>
 
@@ -164,11 +164,11 @@ Solder the resistors too. Follow the schematic to check all components' places!
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183714768-36938734-e8f4-47a3-a17f-3ec99a77c3ed.png" width=40%"></div>
 
-Continue soldering the passive components, and don't forget about D1 in top left corner. A note here though, DO NOT solder L1-L4, C3-C6 but short them as shown:
+Continue soldering the passive components, and don't forget about the D1 in the top left corner. A note here though, DO NOT solder L1-L4, or C3-C6, but instead short them as shown:
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/185375031-2d0da134-1bd5-498c-af71-0dc2fc64a52d.png" width=40%"></div>
 
-Keep those elements in case where your audio would be poor quality.
+Keep those elements in case your audio ends up being poor quality.
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183714943-7e35942b-b9c0-44b7-b5c1-3a779a7a4442.png" width=40%"></div>
 
@@ -180,11 +180,11 @@ Bend them down:
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183715672-c5fe7806-4cdd-4b12-ab26-b413e6687f6a.png" width=40%"></div>
 
-And attach on place. The blue/gray strip on them indicates the cathode (**minus** side). The other one goes on the plus! Make EXTRA sure that you haven't swapped their leads, they won't work properly.
+And attach in place. The blue/gray strip on them indicates the cathode (**minus** side). The other one goes on the plus! Make EXTRA sure that you haven't swapped their leads, or else they won't work properly.
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183715700-046d66cb-6333-450f-b6c0-ddc8cb5d73e1.png" width=40%"></div>
 
-One of last things to do is to connect the radio module with the SMA connector. There's a small IPX connector on it, so I grabbed myself a [small kit with a coaxial wire and an SMA antenna](https://aliexpress.com/item/1005001418963771.html). Cut it down to about 40mm length, or whatever is suitable for your setup:
+One of the last things to do is to connect the radio module with the SMA connector. There's a small IPX connector on it, so I grabbed myself a [small kit with a coaxial wire and an SMA antenna](https://aliexpress.com/item/1005001418963771.html). Cut it down to about 40mm in length, or whatever is suitable for your setup:
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183717214-1bfa4375-c6c2-48d5-9294-1db98d3a5b06.png" width=40%"></div>
 
@@ -198,11 +198,11 @@ Tin it (and make sure to not make bridges!)
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183718540-b3da0b49-cad8-4a11-af1a-6d9dd10bb697.png" width=60%"></div>
 
-And solder it symmetrically, again make extra sure that the core isn't shorted to the shield. Use a multimeter to check it!
+Solder it symmetrically, and once again make extra sure that the core isn't shorted to the shield. Use a multimeter to check it!
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183718604-6d133bb5-040c-46f1-85ed-5e1440b1ff6f.png" width=60%"></div>
 
-This is another checkpoint. Take some more haribos. We can boot up the Pi already! Make sure that your board looks just as this one:
+This is another checkpoint. Eat some more haribos. We can boot up the Pi already! Make sure that your board looks just like this one:
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183721577-3c4e15c9-e584-4640-82dc-eafe48041f2f.png" width=90%"></div>
 
@@ -211,22 +211,22 @@ This is another checkpoint. Take some more haribos. We can boot up the Pi alread
 # Testing
 If you feel confident about your beautiful work, insert the SD card you prepared earlier. If everything goes fine, the green LED should start blinking. If not, well... welcome to the club of having a fried pi. 
 
-Just kidding, check if you connected the battery properly, your SD card is all good, and try to maybe flip the switch. Once you finally got your Pi working, log in via the SSH and type in `sudo shutdown now`. After a minute or two, flip the switch off and remove the battery.
+Just kidding, check if you connected the battery properly, if your SD card is all good, and try to maybe flip the switch. Once you finally got your Pi working, log in via the SSH and type in `sudo shutdown now`. After a minute or two, flip the switch off and remove the battery.
 # Assembling the LCD
-Everything you see is exposed and goes under the screen, you *must* hide with a piece of kapton tape. Audio jack, all test pads, as well as part of the USB C connector. Stick some double-sided tape too:
+Everything you see is exposed and goes under the screen, you *must* hide with a piece of kapton tape : audio jack, all test pads, as well as part of the USB C connector. Stick some double-sided tape too:
 
 ![image](https://user-images.githubusercontent.com/36605644/185246637-0da13fb3-c8d9-4cda-a259-9b186f18a2d3.png)
 
-Do similar thing for the battery.
+Do a similar thing for the battery.
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/185246748-0f686146-2ed6-46db-979b-1879c47d28e3.png" width=40%"></div>
 
-Now, open the connector levers and very carefully slide the large ribbon through the hole. Use tweezers to push it inside the connector, and once it's properly aligned - close the lever. Do similar thing with the smaller ribbon too. The backside of the PCB should look like this:
+Now, open the connector levers and very carefully slide the large ribbon through the hole. Use tweezers to push it inside the connector, and once it's properly aligned, close the lever. Do a similar thing with the smaller ribbon too. The backside of the PCB should look like this:
 
 ![image](https://user-images.githubusercontent.com/36605644/185246988-b02fb5f6-032c-4352-9379-777fc9e03a10.png)
 
-But don't stick the screen yet, we will do it soon! 
-One of the last things to do, is to prepare the speakers. Cut the wire on one speaker so it matches the shorter one on the picture below, and use those wires to expand the second speaker. Once you're done, twist the wires so they look just like in the reference below. The shorter speaker goes to SPK_L and longer one to SPK_R.
+But don't stick the screen yet, we will do that soon! 
+One of the last things to do is to prepare the speakers. Cut the wire on one speaker so it matches the shorter one in the picture below, and use those wires to expand the second speaker. Once you're done, twist the wires so they look just like they do in the reference below. The shorter speaker goes to SPK_L and longer one to SPK_R.
 
 ![image](https://user-images.githubusercontent.com/36605644/185375666-16a858a3-1bfd-4f8a-b45a-79d2938ce871.png)
 
