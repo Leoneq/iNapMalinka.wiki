@@ -5,13 +5,13 @@
 To assemble the handheld, you will need both tools and soldering skills. It would be really cool if you had a hotair station - but in this tutorial I will show you how to assemble the Malinka just with a soldering iron. Tool checklist:
 * cutting pliers
 * tweezers
-* solder (preferably thin and containing lead (Sn60Pb40), i use 0.4mm)
+* solder (preferably thin and containing lead (Sn60Pb40), I use 0.4mm)
 * desoldering wire 
 * kapton tape
 * double sided tape
 * flux or soldering paste
 * IPA alcohol/isopropanol
-* a multimeter (a cheapest one will even do)
+* a multimeter (even a cheap one will do)
 * a screwdriver
 * ESD cloth along with an ESD brush
 * third hand and/or PCB holder
@@ -28,20 +28,20 @@ Optional, but really recommended:
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183704973-146618c2-46a1-47fd-b507-26c418b1bcdf.png" width=70%></div>
 
-The Bill-Of-Materials is included in the repository. You will need two M2.5 screws with nuts and washers too for the assembly process. Don't remember about the SD card too!
+The Bill-Of-Materials is included in the repository. You will also need two M2.5 screws with nuts and washers for the assembly process. Don't forget about the SD card too!
 
 # Soldering
-Before assembling process, make sure that you have everything you need - all parts and tools. The assembly process can take up to 6 hours, so prepare a cup of water and haribo bears too, just to keep you motivated during the process. Let's go!
+Before starting the assembly process, make sure that you have everything you need - all parts and tools. The assembly process can take up to 6 hours, so prepare a cup of water and haribo bears too, just to keep you motivated during the process. Let's go!
 ## FFC connectors
-We will begin with the hardest part - just so if you screw up, you won't waste so much time. Preheat your soldering station to your favourite temperature. Mount your PCB so its rigid and you can solder it in a comfortable way. Apply a generous amount of solder flux on the pins.
+We will begin with the hardest part - just so if you screw up, you won't waste as much time. Preheat your soldering station to your favorite temperature. Mount your PCB so it's rigid and you can solder it in a comfortable way. Apply a generous amount of solder flux on the pins.
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183706627-da7c6fb5-0793-4d53-af47-1d8504cc4172.png" width=70%></div>
 
-Stick the connector on place, and align it so the pins are meeting pads almost perfectly. Take your time. If you are sure you did it well, solder one mounting pad on the side of the connector:
+Stick the connector in place, and align it so the pins are meeting the pads almost perfectly. Take your time. If you are sure you did it well, solder one mounting pad on the side of the connector:
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707008-79015ad1-c477-45a4-ba73-0aafff51260d.png" width=70%"></div>
 
-Solder the other side too, and again check if nothing moved. If you think everything's fine, then apply solder on all the pins. Basically, you want to make a huge solder bridge like here:
+Solder the other side too, and check if nothing moved again. If you think everything's fine, then apply solder on all the pins. Basically, you want to make a huge solder bridge like here:
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707295-8baa8120-eb71-4d1c-ac12-e394190aa6ba.png" width=70%"></div>
 
@@ -53,31 +53,31 @@ Once finished, it should look quite neat already. Make sure if there aren't any 
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183707990-679379e3-f019-415d-9355-557aeb496421.png" width=70%"></div>
 
-After this step, the connector is basically soldered. Now we need to clean the remaining flux - apply a lot of IPA alcohol, and use brush and cloth to remove the remaining flux. It should be removed from the connector, pins, and of course - brush the inside of the connector too. A good approach is to put some alcohol inside, wait a second, and apply some compressed air inside. No flux can remain inside the connector! Remember to flip the lever during cleaning too.
+After this step, the connector is basically soldered. Now we need to clean the remaining flux - apply a lot of IPA alcohol, and use a brush and some cloth to remove the remaining flux. It should be removed from the connector, pins, and of course be sure to brush the inside of the connector too. A good approach is to put some alcohol inside, wait a second, and then spray some compressed air inside. No flux can remain inside the connector! Remember to flip the lever during cleaning too.
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183708281-df457b97-e6fb-41e8-abe4-7ba2ac1c6dcb.png" width=70%"></div>
 
-Once finished, the connector should look pretty well, and no flux should be visible. 
+Once finished, the connector should look pretty good, and no flux should be visible. 
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183708721-3eb1828c-b8c8-4fb0-89b8-c773964021e6.png" width=70%"></div>
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183708737-d713f1f8-480a-4619-8ff1-ae8125ab58b4.png" width=70%"></div>
 
-Congratulations, if you made it so far! Take a break, eat a haribo bear. There are only 3 smaller connectors left!! Repeat the process for them too, but if you feel confident, try soldering them just by applying only necessary amount of solder. Use magnifier or your phone if you need to see connections more clearly, as I do:
+If you made it this far, congratulations! Take a break, and eat a haribo bear. There are only 3 smaller connectors left!! Repeat the process for them too, but if you feel confident, try soldering them just by applying only the necessary amount of solder. Use a magnifier or your phone if you need to see connections more clearly, as I do:
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183709258-7ae6c179-b4a5-430f-8eb1-16398fc769e3.png" width=70%"></div>
 
 ## Raspberry Pi
-Once we are done with them, the hardest part is over. Time for the semi-hard part - the Raspberry Pi. Don't mind that my Pi is cut in the corner, you **don't** need to do it. Mount the Pi on it's place using two screws, washers are necessary to not damage the PCB!
+Once we are done with them, the hardest part is over. Time for the semi-hard part - the Raspberry Pi. Don't mind that my Pi is cut in the corner, you **don't** need to do it. Mount the Pi in it's place using two screws, washers are necessary to not damage the PCB!
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183709705-46685978-bb1d-410a-8c32-3064fd495edd.png" width=60%"><img src="https://user-images.githubusercontent.com/36605644/183709747-08b61a7e-930d-4063-9cac-60bd311f5d45.png" width=22.5%"></div>
 
-The Pi is surface-mount here, which means that soldering it will be quite different. You need to put the tip of soldering iron into the "cup", put some solder on it, and remove the iron. Remember to apply the flux if needed. Repeat the process for other 39 cups: 
+The Pi is surface-mount, which means that soldering it will be quite different. You need to put the tip of soldering iron into the "cup", put some solder on it, and remove the iron. Remember to apply the flux if needed. Repeat the process for the other 39 cups: 
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183710273-c8f56247-7bc9-4fd5-a4cd-28fe45b20867.png" width=60%"></div>
 
-Remember to clean it from remaining flux, using IPA, cloth and brush. This is also a good moment to desolder the power USB, as we don't need this one. Do it *very carefully*.
-Once you think you're done - you **must** check if you have soldered all pads correctly. Use some common pins and exposed pads for that, and check along with this list (first 3.3v pin is the square one):
+Remember to clean it of remaining flux using IPA, cloth, and brush. This is also a good moment to desolder the power USB, as we don't need it. Do it *very carefully*.
+Once you think you're done, you **must** check if you have soldered all the pads correctly. Use some common pins and exposed pads for that, and check along with this list (first 3.3v pin is the square one):
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183711183-3fa64f4e-8b86-4df5-a7d6-10d65c1116e6.png" width=60%"></div>
 
@@ -104,7 +104,7 @@ TFT_LED,    RADIO_MOSI
 GND,        RADIO_SCK
 ```
 ## ICs
-Once you're done with it, and all connections are checked and fixed, it's time for another haribo bear(s). Now only small SMD components are left - let's begin with smallest U3 - tin one corner pad:
+Once you're done with the Pi, and all connections are checked and fixed, it's time for another haribo bear(s). Now only small SMD components are left - let's begin with smallest U3 - tin one corner pad:
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183712586-d09ba9a0-033f-4317-b055-baf8a183d7cc.png" width=40%"></div>
 
