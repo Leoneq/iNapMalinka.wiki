@@ -13,9 +13,6 @@ Nuklear is an ANSI-C written, single header library. It doesn't require many dep
 **As of now, LVGL gets confused with touch and joystick input! To get it working, you need to disable the joystick driver with `sudo killall malinkabtn`!** I'm working on the fix.  
 I got the LVGL working in simulator mode (doesn't require running X-Server manually), and Nuklear as well (requires X11). If you have chosen to use LVGL, a simulator on PC may be useful!  
 
-# Setting up the test platform
-My test platform is going to consist of a microcontroller of choice, 3 servos, a (builtin) LED, and a DS18B20 digital temperature sensor, as well as a tact switch.  
-
 # Programming the test platform
 You will need to make compatible code on the receiver and the transceiver, using your libraries of choice - this is why I don't share any example code.  (and hey, if you actually made this project, you probably aren't new in programming NRFs)  
 
