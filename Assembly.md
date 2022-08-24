@@ -232,6 +232,64 @@ One of the last things to do is to prepare the speakers. Cut the wire on one spe
 
 Aaaaaaand we're done! Insert the battery and turn the Malinka on. If you can see that the screen shows EmulationStation after few seconds, there's nothing left but to attach it with the double-sided tape. If you don't see any picture, head to the troubleshooting page.
 
+![image](https://user-images.githubusercontent.com/36605644/186488843-ba01dfe0-3429-40fd-9508-8b8cd81f186b.png)
+
+![image](https://user-images.githubusercontent.com/36605644/186488911-e9d5c6bd-75f8-4788-9cb6-58b9fcbca9a6.png)
+
 # Mounting the case
+Shutdown the Pi again, and detach the battery. Push the controller buttons and check if they're sliding smoothly - they *must* slide smoothly. 
+
+![image](https://user-images.githubusercontent.com/36605644/186489686-0b9cd176-502f-4df4-abb4-0a7e3967926f.png)
+
+Put the rubber pads on them. You can see that they're not symmetrical, one side is 1mm longer - make it parallel to the longer edge of the PCB (horizontal). 
+
+![image](https://user-images.githubusercontent.com/36605644/186489823-075f4201-132e-424f-ade6-0ddf4a5ecdaa.png)
+
+Don't forget about side buttons too! Make sure to slide the switch to the left.
+
+![image](https://user-images.githubusercontent.com/36605644/186489934-0dae61ab-6062-4935-8434-5a0dfebd17bb.png)
+
+Now, very carefully, push the PCB inside. The SMA connector should go all the way through the hole. The rubber pads must remain in place!
+
+![image](https://user-images.githubusercontent.com/36605644/186490095-6663f6cb-7846-46f5-b4f9-aa291ff6a750.png)
+
+Press the PCB down. The USB connector on the Pi should 'jump' into the place, and power switch should be matched too. 
+
+![image](https://user-images.githubusercontent.com/36605644/186490308-f70aa8f9-8ba0-4e55-9a71-a2d93d886414.png)
+
+![image](https://user-images.githubusercontent.com/36605644/186491170-b2963b7c-779d-43c1-aad1-1fd98c34ec4f.png)
+
+
+Inspect the alignment of the rubber pads. Fix them if they're not in place - you can easily detect that by pressing button and "feeling something wrong"
+
+![image](https://user-images.githubusercontent.com/36605644/186490428-f956fe37-cbf8-41f4-b395-1560790693e4.png)
+
+Put the joysticks on place, and screw them on place. **Do not use too much force!!!** The plastic mounts on them are really thin and too much torque can break them. Stop once you feel more resistance.
+
+![image](https://user-images.githubusercontent.com/36605644/186490777-ea5f50ed-3fb5-4cde-a84d-0922948b81d9.png)
+
+![image](https://user-images.githubusercontent.com/36605644/186490871-4260edb2-7a76-4bfc-8b05-d78b118a9675.png)
+
+Pull up the lever, and **even more carefully** slide the ribbon inside using tweezers. The joysticks have carbon paths so they will wear out after 3 or 4 insertions. Once in place, you probably don't want to disconnect them.
+
+![image](https://user-images.githubusercontent.com/36605644/186492392-a745767b-03b9-466d-83d5-9bee31b1180c.png)
+ 
+Time for the triggers. A trigger in place should look like this:
+
+![image](https://user-images.githubusercontent.com/36605644/186492558-0368e7f7-9b47-47a5-ba0a-1f0761c4f393.png)
+
+![image](https://user-images.githubusercontent.com/36605644/186492614-2c2522f8-e0a5-4b23-8e4f-17960e6cdd2f.png)
+
+The backside should look as shown. If the cables are getting over mounting holes, secure them using kapton tape. 
+
+![image](https://user-images.githubusercontent.com/36605644/186493082-89bbfefb-28ec-4aae-a24c-c0cfceed7b7e.png)
+
+Finally, gently push in the cover, making sure that triggers are still in place. The 6 screws shouldn't stick out at all.
+
+![image](https://user-images.githubusercontent.com/36605644/186493595-086b76b5-275f-40b9-b85f-8c1be5dfcae9.png)
+
+This is how the finished product should look like!!
+
+![image](https://user-images.githubusercontent.com/36605644/186493796-b419f9f1-4031-4ea3-bce7-a10d16b3d8f3.png)
 
 # Finishing touches
