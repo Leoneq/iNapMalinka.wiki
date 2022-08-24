@@ -292,4 +292,4 @@ This is how the finished product should look like!!
 
 ![image](https://user-images.githubusercontent.com/36605644/186493796-b419f9f1-4031-4ea3-bce7-a10d16b3d8f3.png)
 
-# Finishing touches
+Head to [the user guide](https://github.com/Leoneq/iNapMalinka/wiki/User-guide) to learn how to use Malinka!
