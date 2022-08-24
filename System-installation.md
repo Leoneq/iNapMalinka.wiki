@@ -29,24 +29,10 @@ RetroPie comes with built-in Samba and by default there are 4 folders: bios, rom
 ### Windows side
 Go to Control Panel, select Programs and "Turn Windows features on or off". Make sure to select "SMB 1.0/CIFS File Sharing Support"
 ![image](https://user-images.githubusercontent.com/36605644/174090723-aa3f02d4-f284-4862-b5ca-cc15fa04e083.png)
-### Pi side
-Execute the command: `sudo nano /etc/samba/smb.conf`, or open the file smb.conf manually and add following text at the very bottom of the file:
-```
-[root]
-comment = root
-path = "/"
-writeable = yes
-guest ok = yes
-create mask = 0644
-directory mask = 0755
-force user = pi
-```
-Save, reboot the system and after typing `\\RETROPIE` in File Explorer, the root folder should be visible.
-(note: if you want, you can replace the pi user with root: `force user = root`)
 
-![image](https://user-images.githubusercontent.com/36605644/174091651-149f6bf4-ad5f-47d1-b4c9-3563675d831c.png)
+In the file explorer, type in `\\RETROPIE`, and we are all done!
 
-And that's everything you need if you installed the OS from prepared image. Good luck with the next step!
+That's everything you need if you installed the OS from prepared image. Good luck with the next step!
 
 
 
