@@ -31,7 +31,7 @@ Optional, but really recommended:
 The Bill-Of-Materials is included in the repository. You will also need two M2.5 screws with nuts and washers for the assembly process. Don't forget about the SD card too!
 
 # Soldering
-Before starting the assembly process, make sure that you have everything you need - all parts and tools. The assembly process can take up to 6 hours, so prepare a cup of water and haribo bears too, just to keep you motivated during the process. Let's go!
+Before starting the assembly process, make sure that you have everything you need - all parts and tools. Remember to print the case, and install system on the Pi before assembling the rest! The assembly process can take up to 6 hours, so prepare a cup of water and haribo bears too, just to keep you motivated during the process. Let's go!
 ## FFC connectors
 We will begin with the hardest part - just so if you screw up, you won't waste as much time. Preheat your soldering station to your favorite temperature. Mount your PCB so it's rigid and so you can solder it in a comfortable way. Apply a generous amount of solder flux on the pins.
 
