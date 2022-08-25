@@ -234,7 +234,7 @@ Aaaaaaand we're done! Insert the battery and turn the Malinka on. If you can see
 
 ![image](https://user-images.githubusercontent.com/36605644/186488843-ba01dfe0-3429-40fd-9508-8b8cd81f186b.png)
 
-![image](https://user-images.githubusercontent.com/36605644/186488911-e9d5c6bd-75f8-4788-9cb6-58b9fcbca9a6.png)
+![image](https://user-images.githubusercontent.com/36605644/186748989-abf88818-ec1c-4c91-9e3a-687267cf53a4.png)
 
 # Mounting the case
 Shutdown the Pi again, and detach the battery. Push the controller buttons and check if they're sliding smoothly - they *must* slide smoothly. 
@@ -264,7 +264,7 @@ Inspect the alignment of the rubber pads. Fix them if they're not in place - you
 
 ![image](https://user-images.githubusercontent.com/36605644/186490428-f956fe37-cbf8-41f4-b395-1560790693e4.png)
 
-Put the joysticks on place, and screw them on place. **Do not use too much force!!!** The plastic mounts on them are really thin and too much torque can break them. Stop once you feel more resistance.
+Put the joysticks on place, and screw them but **don't use too much force!!!** The plastic mounts on them are really thin and too much torque can break them. Stop once you feel more resistance.
 
 ![image](https://user-images.githubusercontent.com/36605644/186490777-ea5f50ed-3fb5-4cde-a84d-0922948b81d9.png)
 
@@ -272,13 +272,11 @@ Put the joysticks on place, and screw them on place. **Do not use too much force
 
 Pull up the lever, and **even more carefully** slide the ribbon inside using tweezers. The joysticks have carbon paths so they will wear out after 3 or 4 insertions. Once in place, you probably don't want to disconnect them.
 
-![image](https://user-images.githubusercontent.com/36605644/186492392-a745767b-03b9-466d-83d5-9bee31b1180c.png)
- 
+![image](https://user-images.githubusercontent.com/36605644/186750239-2e19a856-1dc6-4f02-9b58-d2496fc93345.png)
+
 Time for the triggers. A trigger in place should look like this:
 
 ![image](https://user-images.githubusercontent.com/36605644/186492558-0368e7f7-9b47-47a5-ba0a-1f0761c4f393.png)
-
-![image](https://user-images.githubusercontent.com/36605644/186492614-2c2522f8-e0a5-4b23-8e4f-17960e6cdd2f.png)
 
 The backside should look as shown. If the cables are getting over mounting holes, secure them using kapton tape. 
 
