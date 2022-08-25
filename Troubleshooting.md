@@ -17,6 +17,9 @@ Type in `dmesg | grep ft` to show all boot messages related to `ft`. If you get 
 
 Your touch panel isn't connected properly. Check once again if your ribbon is attached properly, and if your connector is soldered as it should be.
 
+### The touch panel goes crazy!
+It's probably because of pressure from the case. Try to tighten or loosen a few screws and see if that helps. If the touchscreen isn't working properly even without case, it may be broken.
+
 # Raspberry Pi
 ### The Pi doesn't boot
 Make sure that more than 3.3v are being applied to the 5v pins - a charged battery should provide 4.2v. Remember to flip the switch, insert the SD card, and again, check the connections.
