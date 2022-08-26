@@ -1,4 +1,4 @@
-# iNap malinka WIKI
+# iNap Malinka Wiki
 
 [System installation](https://github.com/Leoneq/iNapMalinka/wiki/System-installation)
 
