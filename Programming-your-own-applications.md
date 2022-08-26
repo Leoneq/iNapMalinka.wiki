@@ -5,10 +5,6 @@ The main destiny of Malinka is to be a radio transmitter. You can write your app
 
 Note that both RF24 and LVGL can be programmed in C and Python! I will show an example of creating a robot arm interface, using NRF24L01 and Arduino. Quoting the famous electrician, *let's get started!*
 
-## What is LVGL
-The "Light and Versatile Embedded Graphics Library", LVGL for short, is a powerful, opensource GUI library. It can run on just 16kB RAM, and still offers beautiful GUI effects and animations known from "desktop" UI libraries. It can work on pretty much *any* platform, and porting is quite easy. There's also a drag-and-drop editor for GUIs, and a PC simulator which we will use.
-## What is Nuklear
-Nuklear is an ANSI-C written, single header library. It doesn't require many dependencies, and as said before, it's pretty lightweight. Would be useful for more critical applications.  
 ### Setting up the environment
 **As of now, LVGL gets confused with touch and joystick input! To get it working, you need to disable the joystick driver with `sudo killall malinkabtn`!** I'm working on the fix.  
 I got the LVGL working in simulator mode (doesn't require running X-Server manually), and Nuklear as well (requires X11). If you have chosen to use LVGL, a simulator on PC may be useful!  
