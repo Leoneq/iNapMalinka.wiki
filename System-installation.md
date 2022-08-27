@@ -1,5 +1,5 @@
 # System image or manual installation
-The recommended way to install the OS onto the Malinka is to install a provided OS image available here (todo!). It's as simple as burning the image onto an SD card using your favorite software, and that's all. However, if for any reason you wish to install everything on your pure RetroPie install, [this guide](https://github.com/Leoneq/iNapMalinka-code) will show you what to do.
+The recommended way to install the OS onto the Malinka is to install a provided OS image available [here](https://www.dropbox.com/s/fcdrsqagcn6iyf1/malinka_27082022.zip?dl=0). It's as simple as burning the image onto an SD card using your favorite software, and that's all. However, if for any reason you wish to install everything on your pure RetroPie install, [this guide](https://github.com/Leoneq/iNapMalinka-code) will show you what to do.
 
 # Enabling SSH
 After you burned your system image, we need to enable SSH connection and tell Raspberry to which wifi connect. After burning your SD card, you should see a "boot" partition - copy the files "ssh" (note the lack of extension) and "wpa_supplicant.conf". Open the latter file and remember to update your country, SSID and password!
