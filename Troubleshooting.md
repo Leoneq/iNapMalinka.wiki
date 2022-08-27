@@ -6,6 +6,7 @@ If your device isn't working properly, you should find a solution here.
 * emulators need manual button configuration (for some reason emulationstation cant make a good default config)
 * LVGL gets confused with input from both touchscreen and joysticks
 * for some reason, the overlay for touchscreen needs to be trcompiled on any new system
+* chromium isn't working with alsa equalizer
 
 Those issues hopefully will be fixed in the future, if you want to help then please contribute at [iNapMalinka-Code](https://github.com/Leoneq/iNapMalinka-code)!
 
