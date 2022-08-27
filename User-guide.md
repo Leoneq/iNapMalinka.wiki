@@ -4,12 +4,13 @@ The default button layout for Malinka:
 ![btns](https://user-images.githubusercontent.com/36605644/177203624-8cf71078-0306-4fae-aaa0-4d3abce434ba.png)
 
 Additionally:
-* quickly press the System button to lock/unlock device
-* to exit a game, press Start+Select
+* the system button is configured as "BTN_C"
+* it can be used as a hotkey!
+* the default configuration is with "select" button as the hotkey
 * to change the volume, press System+L or R
-* to mute/unmute the sound, press System+A
-* to force a system shutdown, press System+B
-* to hide/show overlay, press System+X
+* to hibernate the device, press System+A
+* to mute/unmute the sound, press System+B
+* to hide/show overlay, press System+Y
 
 ## Connectors
 * plugging in headphones automatically turns off the speakers
