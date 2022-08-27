@@ -1,4 +1,12 @@
 If your device isn't working properly, you should find a solution here.
+
+# ⚠ KNOWN ISSUES ⚠
+* the battery percentage actually shows just the voltage, which changes not linearly
+* the overlay doesn't update when framebuffer isn't updated
+* emulators need manual button configuration (for some reason emulationstation cant make a good default config)
+* LVGL gets confused with input from both touchscreen and joysticks
+* for some reason, the overlay for touchscreen needs to be trcompiled on any new system
+
 # Display
 ### The display isn't working, but the Pi is.
 First of all, check that you've soldered the FPC connector right. There's a very high chance that even though it looks ok, it may be not soldered properly. Try to solder it again and check the connections with a multimeter. 
