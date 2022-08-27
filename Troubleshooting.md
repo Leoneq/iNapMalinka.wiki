@@ -7,6 +7,8 @@ If your device isn't working properly, you should find a solution here.
 * LVGL gets confused with input from both touchscreen and joysticks
 * for some reason, the overlay for touchscreen needs to be trcompiled on any new system
 
+Those issues hopefully will be fixed in the future, if you want to help then please contribute at [iNapMalinka-Code](https://github.com/Leoneq/iNapMalinka-code)!
+
 # Display
 ### The display isn't working, but the Pi is.
 First of all, check that you've soldered the FPC connector right. There's a very high chance that even though it looks ok, it may be not soldered properly. Try to solder it again and check the connections with a multimeter. 
