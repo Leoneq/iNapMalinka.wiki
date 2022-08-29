@@ -41,7 +41,8 @@ The licence allows you to create your own version of Malinka, just as long as yo
 * ❌ add a soundcard via i2s (cannot have spi1 and i2s at once)
 * ❌ merge usb user with usb charge into one usb c (would need an advanced USB controller)
 * ❌ consider a microcontroller instead of standalone adc - not everyone has a programmer
-* ❌ consider a better lcd - ips screen would take almost all pins, thus requiring a uc too
+* ❌ consider a better lcd - ips screen would take almost all pins, thus requiring a uc too  
+
 A neat addition would be hidden antenna, cuz that exposed SMA connector doesn't look really well. 
 
 # Software changes
