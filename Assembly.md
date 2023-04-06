@@ -184,7 +184,8 @@ And attach in place. The blue/gray strip on them indicates the cathode (**minus*
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183715700-046d66cb-6333-450f-b6c0-ddc8cb5d73e1.png" width=40%"></div>
 
-One of the last things to do is to connect the radio module with the SMA connector. There's a small IPX connector on it, so I grabbed myself a [small kit with a coaxial wire and an SMA antenna](https://aliexpress.com/item/1005001418963771.html). Cut it down to about 40mm in length, or whatever is suitable for your setup:
+One of the last things to do is to connect the radio module with the SMA connector. There's a small IPX connector on it, so I grabbed myself a [small kit with a coaxial wire and an SMA antenna](https://aliexpress.com/item/1005001418963771.html). NOTE: That antenna is meant for GSM, not 2.4GHZ! It needs to be tested, so be careful. 
+Cut it down to about 40mm in length, or whatever is suitable for your setup:
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183717214-1bfa4375-c6c2-48d5-9294-1db98d3a5b06.png" width=40%"></div>
 
