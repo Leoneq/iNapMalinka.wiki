@@ -128,7 +128,7 @@ Apply even more flux, and when pressing the module into the main board, solder t
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713442-0c6e3dc1-3b7f-42e4-8e4a-8cabcfccced0.png" width=60%"></div>
 
-Solder the rest of the pins, and voila! This is the result you should have so far:
+Solder the rest of the pins, and voila! This is the result you should have so far: (note: this is a picture of an older version, you need to solder R10, C12, C10 and R18 near the U2 too!)
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183713616-6d0e90d4-e514-49df-9d2b-acfb0439c0a1.png" width=60%"></div>
 
@@ -164,7 +164,7 @@ Solder the resistors too. Follow the schematic to check all components' places!
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/183714768-36938734-e8f4-47a3-a17f-3ec99a77c3ed.png" width=40%"></div>
 
-Continue soldering the passive components, and don't forget about the D1 in the top left corner. A note here though, DO NOT solder L1-L4, or C3-C6, but instead short them as shown:
+Continue soldering the passive components, and don't forget about the D1 in the top left corner. A note here though, DO NOT solder L1-L4, or C3-C6 yet. Leave C3-C6 free and short L1-L4 as pictured. You can add them once your sound turns out to be of poor quality.
 
 <div align="center"><img src="https://user-images.githubusercontent.com/36605644/185375031-2d0da134-1bd5-498c-af71-0dc2fc64a52d.png" width=40%"></div>
 
